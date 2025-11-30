@@ -1,0 +1,551 @@
+{
+    "assets": [
+        {
+            "name": "ui_prefabs",
+            "hash": "9ffa441122dc7a454f774f16c8d51bde",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Prefabs/UI"
+            ],
+            "atlases": [],
+            "dependencies": [
+                "arena",
+                "fonts",
+                "materials",
+                "sounds",
+                "sprites",
+                "ui_images"
+            ]
+        },
+        {
+            "name": "meta_game",
+            "hash": "4bf02b410b5497e18c929b012bd9660e",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Paths"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "ui_images",
+            "hash": "1f75bbb2d688a7419464f2b7b2450f29",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Images/UI"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "atlases",
+            "hash": "80abacd29ed5551b76977f4ca0d7138b",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Atlases/Regalias.spriteatlas",
+                "Assets/Atlases/Skins.spriteatlas",
+                "Assets/Atlases/UI_Application.spriteatlas",
+                "Assets/Atlases/UI_Application_HQ.spriteatlas"
+            ],
+            "atlases": [
+                "Regalias",
+                "Skins",
+                "UI_Application",
+                "UI_Application_HQ"
+            ],
+            "dependencies": [
+                "sprites"
+            ]
+        },
+        {
+            "name": "atlases_arena",
+            "hash": "e21bc943aeec8dd7a6d10c80fa293428",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Atlases/Slugs.spriteatlas",
+                "Assets/Atlases/UI_Arena.spriteatlas",
+                "Assets/Atlases/UI_Arena_HQ.spriteatlas",
+                "Assets/Atlases/Blobs.spriteatlas"
+            ],
+            "atlases": [
+                "Slugs",
+                "UI_Arena",
+                "UI_Arena_HQ",
+                "Blobs"
+            ],
+            "dependencies": [
+                "sprites"
+            ]
+        },
+        {
+            "name": "atlases_meta",
+            "hash": "3ab8066ae837810a3b817b6a106a7584",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Atlases/UI_Meta.spriteatlas",
+                "Assets/Atlases/UI_Meta_HQ.spriteatlas"
+            ],
+            "atlases": [
+                "UI_Meta",
+                "UI_Meta_HQ"
+            ],
+            "dependencies": [
+                "sprites"
+            ]
+        },
+        {
+            "name": "atlases_sd",
+            "hash": "c3de78d472aabdb5576340a78f9cddd4",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Atlases_SD/Regalias_SD.spriteatlas",
+                "Assets/Atlases_SD/Skins_SD.spriteatlas",
+                "Assets/Atlases_SD/UI_Application_SD.spriteatlas",
+                "Assets/Atlases_SD/UI_Application_HQ_SD.spriteatlas"
+            ],
+            "atlases": [
+                "Regalias_SD",
+                "Skins_SD",
+                "UI_Application_SD",
+                "UI_Application_HQ_SD"
+            ],
+            "dependencies": [
+                "atlases",
+                "sprites"
+            ]
+        },
+        {
+            "name": "atlases_arena_sd",
+            "hash": "d77cadaa25c8c41e94811512c8b7f434",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Atlases_SD/Slugs_SD.spriteatlas",
+                "Assets/Atlases_SD/UI_Arena_SD.spriteatlas",
+                "Assets/Atlases_SD/UI_Arena_HQ_SD.spriteatlas",
+                "Assets/Atlases_SD/Blobs_SD.spriteatlas"
+            ],
+            "atlases": [
+                "Slugs_SD",
+                "UI_Arena_SD",
+                "UI_Arena_HQ_SD",
+                "Blobs_SD"
+            ],
+            "dependencies": [
+                "atlases_arena",
+                "sprites"
+            ]
+        },
+        {
+            "name": "atlases_meta_sd",
+            "hash": "0eae6c8b7faf3bdea0182fddb3f3158a",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Atlases_SD/UI_Meta_SD.spriteatlas",
+                "Assets/Atlases_SD/UI_Meta_HQ_SD.spriteatlas"
+            ],
+            "atlases": [
+                "UI_Meta_SD",
+                "UI_Meta_HQ_SD"
+            ],
+            "dependencies": [
+                "atlases_meta",
+                "sprites"
+            ]
+        },
+        {
+            "name": "sprites",
+            "hash": "8fa930b996e8f40ab2a5640f1ae97b98",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Images/ForAtlases"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "materials",
+            "hash": "78ada325b19c84c446fd0ff684d12f62",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Materials/Arena",
+                "Assets/Materials/UI"
+            ],
+            "atlases": [],
+            "dependencies": [
+                "sprites"
+            ]
+        },
+        {
+            "name": "skins",
+            "hash": "7c3c68b45755168eabcdbd2a018e7a8f",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Skins"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "regalias",
+            "hash": "1f138eee2f89d2c30659b20db12c4575",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Regalias"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena",
+            "hash": "f6195da5a93719c4c50688b01b587ce5",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Prefabs/Arena"
+            ],
+            "atlases": [],
+            "dependencies": [
+                "fonts",
+                "materials",
+                "sounds",
+                "sprites"
+            ]
+        },
+        {
+            "name": "sounds",
+            "hash": "67461c192b68b2e9634e137eb1bf6ac2",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Sounds"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "strings",
+            "hash": "951cc844d33b800d61981f4289126aa9",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Resources/Strings"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "fonts",
+            "hash": "edf8268d42294d0a4b6e500a63c3eea6",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Fonts/Hanuman-Regular SDF.asset",
+                "Assets/Fonts/LBS SDF.asset",
+                "Assets/Fonts/NotoSansJP-Regular SDF.asset",
+                "Assets/Fonts/NotoSansKR-Regular SDF.asset",
+                "Assets/Fonts/NotoSans-Regular SDF.asset",
+                "Assets/Fonts/NotoSansSC-Regular SDF.asset",
+                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena_skin_forest",
+            "hash": "fd7cf9a8812c6a3dcebb48687a28aa71",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/ArenaSkins/Forest/Prefabs"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena_skin_default",
+            "hash": "1106b8072fe8754181552bc3f20ded18",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/ArenaSkins/Default/Prefabs"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena_skin_desert",
+            "hash": "2da310385e0442dd4fb094f4518b4580",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/ArenaSkins/Desert/Prefabs"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena_skin_halloween",
+            "hash": "6b344081f0d0404821ee639060e4526e",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/ArenaSkins/Halloween/Prefabs"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena_skin_newyear",
+            "hash": "2549e6f5ec4993f381498e8f4ea1424a",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/ArenaSkins/NewYear/Prefabs"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena_skin_dungeonslug",
+            "hash": "9861dce92300d2235be7f8fec6be1ac1",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/ArenaSkins/DungeonSlug/Prefabs"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena_skin_dungeonjuja",
+            "hash": "671e8a0b6715b900b88279581225a24b",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/ArenaSkins/DungeonJuja/Prefabs"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "arena_skin_dungeonbubble",
+            "hash": "1883b7200c323be361c1f5c7dba5e1c3",
+            "enabled": true,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/ArenaSkins/DungeonBubble/Prefabs"
+            ],
+            "atlases": [],
+            "dependencies": []
+        },
+        {
+            "name": "ui_prefabs_mobile",
+            "hash": "c56c1268cbf89da0b6ca8ac5b23e6a77",
+            "enabled": true,
+            "type": 0,
+            "platforms": 6,
+            "baseBundleName": "ui_prefabs",
+            "includes": [
+                "Assets/Prefabs/Mobile/UI"
+            ],
+            "atlases": [],
+            "dependencies": [
+                "arena",
+                "fonts",
+                "materials",
+                "sounds",
+                "sprites",
+                "ui_images",
+                "ui_prefabs"
+            ]
+        },
+        {
+            "name": "theme_new_year",
+            "hash": "67b87cda1f0739f91022a51bf309fd02",
+            "enabled": false,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Theme/NewYear/Prefabs/Bundle",
+                "Assets/Theme/NewYear/Other/Images/ForAtlases"
+            ],
+            "atlases": [],
+            "dependencies": [
+                "arena",
+                "fonts",
+                "materials",
+                "sounds",
+                "sprites",
+                "ui_images",
+                "ui_prefabs"
+            ]
+        },
+        {
+            "name": "theme_new_year_atlases",
+            "hash": "5f804b108e562a4288f6a4da40ba3b83",
+            "enabled": false,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Theme/NewYear/Atlases"
+            ],
+            "atlases": [
+                "UINewYear"
+            ],
+            "dependencies": [
+                "arena",
+                "fonts",
+                "materials",
+                "sounds",
+                "sprites",
+                "theme_new_year",
+                "ui_images",
+                "ui_prefabs"
+            ]
+        },
+        {
+            "name": "theme_halloween",
+            "hash": "9c2c914e51cf6d45feab9481dd07cdb8",
+            "enabled": false,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Theme/Halloween/Prefabs/Bundle",
+                "Assets/Theme/Halloween/Other/Images/ForAtlases"
+            ],
+            "atlases": [],
+            "dependencies": [
+                "arena",
+                "fonts",
+                "materials",
+                "sounds",
+                "sprites",
+                "ui_images",
+                "ui_prefabs"
+            ]
+        },
+        {
+            "name": "theme_halloween_atlases",
+            "hash": "cb24df0f4ea388adce79e7783aa9b08b",
+            "enabled": false,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Theme/Halloween/Atlases/HalloweenMouse.spriteatlas",
+                "Assets/Theme/Halloween/Atlases/HalloweenUI.spriteatlas"
+            ],
+            "atlases": [
+                "HalloweenMouse",
+                "HalloweenUI"
+            ],
+            "dependencies": [
+                "arena",
+                "fonts",
+                "materials",
+                "sounds",
+                "sprites",
+                "theme_halloween",
+                "ui_images",
+                "ui_prefabs"
+            ]
+        },
+        {
+            "name": "theme_halloween_atlases_sd",
+            "hash": "84696fdd0120e0fcbdc935e0d04adb25",
+            "enabled": false,
+            "type": 0,
+            "platforms": 0,
+            "baseBundleName": "",
+            "includes": [
+                "Assets/Theme/Halloween/Atlases_SD/HalloweenMouse_SD.spriteatlas",
+                "Assets/Theme/Halloween/Atlases_SD/HalloweenUI_SD.spriteatlas"
+            ],
+            "atlases": [
+                "HalloweenMouse_SD",
+                "HalloweenUI_SD"
+            ],
+            "dependencies": [
+                "arena",
+                "fonts",
+                "materials",
+                "sounds",
+                "sprites",
+                "theme_halloween",
+                "theme_halloween_atlases",
+                "ui_images",
+                "ui_prefabs"
+            ]
+        }
+    ],
+    "remoteAssetsUrls": [
+        "https://littlesnake.com/cdn/assets/"
+    ],
+    "doNotLoadOnInitialize": true
+}

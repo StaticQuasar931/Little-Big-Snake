@@ -1,0 +1,16 @@
+{
+	"status": 1,
+	"maintenance": 0,
+	"serverAddr": "master.littlebigsnake.com",
+	"serverPort": 8080,
+	"serverPort2": 8443,
+	"requestUrl": "https://littlebigsnake.com/",
+	"assetsUrl": "https://littlebigsnake.com/cdn/assets/",
+	"staticRequestUrl": "https://littlebigsnake.com/",
+	"oauthUrl": "https://littlebigsnake.com/",
+	"sharingUrl": "https://littlebigsnake.com/",
+	"recommendedClientVersion": "2.7.6",
+	"requiredClientVersion": "2.7.6",
+	"redirectUrl": "https://littlesnake.com/approve_server/"
+}
+

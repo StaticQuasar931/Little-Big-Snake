@@ -1,0 +1,6136 @@
+{
+	"frameTimeMs": 10,
+	"moveIntervalMaxMs": 250,
+	"advanceDt": 0.0166,
+	"moveIntervalMax": 0.25,
+	"playersMin": 120,
+	"playersMax": 300,
+	"playersFull": 320,
+	"playersDegenerate": 20,
+	"observersMax": 1000,
+	"getNamesLimit": 20,
+	"getNamesLimitAdmin": 100,
+	"friendsMax": 150,
+	"friendRequestsMax": 20,
+	"friendsMaxStreamer": 400,
+	"friendRequestsMaxStreamer": 80,
+	"updatePlayerTime": 4.0,
+	"controlThreshold": 0.0017,
+	"controlThreshold0": 0.017,
+	"startGameTimeout": 10,
+	"errorCorrectionSpeed": 1.0,
+	"viewRadius": 675,
+	"viewScaleFactor": 0.0075,
+	"viewScaleRatio": 0.7,
+	"topSize": 10,
+	"topRefreshTime": 2.0,
+	"viewRadiusReserve": 1.05,
+	"findFreePointPower": 4.0,
+	"findFreePointRadiusFactor": 0.5,
+	"findFreePointIterations": 50,
+	"miniMapTopSize": 10,
+	"miniMapRefreshTime": 4.0,
+	"miniMapStep": 30,
+	"miniMapMass": 1000,
+	"miniMapThick": true,
+	"lockFriendsCooldown": 30.0,
+	"partsMax": 411,
+	"initialMass": 10,
+	"partFoodScale": 1.0,
+	"snakeSpeed": 200,
+	"snakeSpeedBoosted": 500,
+	"snakeSpeedInLair": 1500,
+	"snakeScaleMax": 6.0,
+	"snakeScaleBase": 0.7,
+	"snakeScaleFactor": 0.01,
+	"partRadius": 11.0,
+	"partsSkipCount": 3,
+	"partsStartMoveCount": 4,
+	"acceleration": 500,
+	"accelerationCost": 30.0,
+	"accelerationCostPercent": 0.5,
+	"accelerationMassPerRefund": 2,
+	"changeAngleDelta": 0.00781,
+	"energyMax": 100.0,
+	"energySpending": 5.0,
+	"energyCharge": 1.0,
+	"energyChargeByMass": 0.1,
+	"energyChargeDelay": 0.5,
+	"waterBoost": 1.0,
+	"waterTurnOn": 0.2,
+	"waterTurnOff": 0.03,
+	"energyMinToAccelerate": 5.0,
+	"friendGroupMassFactor": 0.333,
+	"massMax": 4000000,
+	"restrictFarmMasses": [ 500000, 1000000, 1500000 ],
+	"massFactorMin": 0.2,
+	"rebirthTime": 300,
+	"rebirthAddedMass": 10000,
+	"rebirthPrices": [ 99, 149, 249, 349, 499, 699, 999, 1499, 1999, 2499 ],
+	"foodRadius": 50.0,
+	"snakeFoodRadius": 30.0,
+	"eatingOffsetFactor": 1.0,
+	"foodRespawTime": 10.0,
+	"foodSizeSpawned": 10,
+	"foodDistanceLevel": 6,
+	"foodDistanceFactor": 0.65,
+	"foodAppearanceDelay": 1.0,
+	"deadFoodRate": { "min": 0.3, "max": 0.0 },
+	"deadFoodSize": 15,
+	"deadFoodCountMax": 10,
+	"deadFoodCountMin": 2,
+	"deadFoodRadiusFactor": 1.5,
+	"spawnedSlugMass": 400,
+	"spawnedSlugsMin": 0,
+	"spawnedSlugsMax": 50,
+	"reachDelta": 10.0,
+	"reachSteeringRadiusFactor": 1.5,
+	"creatureMoveStep": 84.0,
+	"juja": {
+		"radius": 30.0,
+		"lifeTime": 0.0,
+		"skins": 5,
+		"mass": 100,
+		"massMax": 500,
+		"sizeFactor": { "min": 0.7, "max": 1.1 },
+		"speedFactor": { "min": 0.8, "max": 1.4 },
+		"deadFoodRate": 0.5,
+		"deadFoodCountMax": 15,
+		"deadFoodRadiusFactor": 1.5,
+		"deadFoodRadiusPower": 2.0,
+		"bigFactor": 2.0,
+		"bigFoodFactor": 4.0,
+		"velocity": 80.0,
+		"acceleration": 161.0,
+		"damping": 1.0,
+		"accelerationDamping": 1.0,
+		"dampingX": 5.0,
+		"velocityXMin": 0.0,
+		"angularVelocity": 2.49997,
+		"angularDamping": 8.0,
+		"angularStiffness": 20.0,
+		"angularTorque": 20.0,
+		"holdFactor": 1.0,
+		"fastAttr": {
+			"velocity": 400.0,
+			"acceleration": 801.0,
+			"damping": 1.0,
+			"accelerationDamping": 1.0,
+			"dampingX": 1.0,
+			"velocityXMin": 0.0,
+			"angularVelocity": 3.99996,
+			"angularDamping": 10.0,
+			"angularStiffness": 40.0,
+			"angularTorque": 40.0,
+			"holdFactor": 1.0
+		},
+		"brakeDamping": 5.0,
+		"turnedDamping": 5.0,
+		"bumpImpulse": { "min": 80.0, "max": 90.0 },
+		"moveRadius": { "min": 400.0, "max": 800.0 },
+		"moveEccentricity": 1.0,
+		"scaredRadius": { "min": 700.0, "max": 1400.0 },
+		"restTime": { "min": 0.5, "max": 1.0 },
+		"sightRadius": { "min": 400.0, "max": 800.0 },
+		"sightSectorDot": { "min": -0.2, "max": -0.8 },
+		"wayPointOffset": 30.0,
+		"eatingTime": 1.0,
+		"hungryRate": 0.3,
+		"foodDistance": 250.0,
+		"foodDistanceValue": 20.0,
+		"foodDistanceWalking": 20.0,
+		"foodDistanceFlying": 200.0,
+		"bigIdleRate": 0.1,
+		"riseTime": 1.0,
+		"riseHalfTime": 0.25,
+		"setTime": 1.0,
+		"setHalfTime": 0.5,
+		"fallTime": 0.5,
+		"dampingTime": 0.5,
+		"unMin": 100.0,
+		"turnDot": 0.7,
+		"turnVelocity": 500.0,
+		"restitution": 1.0,
+		"turnRestitution": 0.2,
+		"walkRestitution": 0.5,
+		"borderRestitution": 1.0,
+		"bumpEnergy": { "min": 10.0, "max": 20.0 },
+		"turnedTime": { "min": 5.0, "max": 7.0 }
+	},
+	"slug": {
+		"radius": 30.0,
+		"lifeTime": 0.0,
+		"skins": 1,
+		"mass": 50,
+		"massMax": 150,
+		"sizeFactor": { "min": 0.7, "max": 1.1 },
+		"speedFactor": { "min": 0.8, "max": 1.4 },
+		"deadFoodRate": 0.5,
+		"deadFoodCountMax": 15,
+		"deadFoodRadiusFactor": 1.0,
+		"deadFoodRadiusPower": 3.0,
+		"bigFactor": 2.0,
+		"bigFoodFactor": 4.0,
+		"velocity": 100.0,
+		"acceleration": 201.0,
+		"damping": 1.0,
+		"accelerationDamping": 1.0,
+		"dampingX": 1.0,
+		"velocityXMin": 0.0,
+		"angularVelocity": 2.49997,
+		"angularDamping": 8.0,
+		"angularStiffness": 20.0,
+		"angularTorque": 20.0,
+		"holdFactor": 1.0,
+		"fastAttr": {
+			"velocity": 450.0,
+			"acceleration": 901.0,
+			"damping": 1.0,
+			"accelerationDamping": 1.0,
+			"dampingX": 1.0,
+			"velocityXMin": 0.0,
+			"angularVelocity": 3.99996,
+			"angularDamping": 10.0,
+			"angularStiffness": 40.0,
+			"angularTorque": 40.0,
+			"holdFactor": 1.0
+		},
+		"brakeDamping": 5.0,
+		"turnedDamping": 5.0,
+		"bumpImpulse": { "min": 80.0, "max": 90.0 },
+		"moveRadius": { "min": 200.0, "max": 400.0 },
+		"moveEccentricity": 0.25,
+		"scaredRadius": { "min": 500.0, "max": 1000.0 },
+		"restTime": { "min": 0.5, "max": 1.0 },
+		"sightRadius": { "min": 150.0, "max": 500.0 },
+		"sightSectorDot": { "min": -1.0, "max": -1.0 },
+		"wayPointOffset": 50.0,
+		"eatingTime": 1.0,
+		"hungryRate": 0.3,
+		"foodDistance": 200.0,
+		"foodDistanceValue": 200.0,
+		"foodDistanceWalking": 20.0,
+		"foodDistanceFlying": 50.0,
+		"bigIdleRate": 0.1,
+		"horde": {
+			"birhtRate": 0.25,
+			"birhtCooldown": 25.0,
+			"size": { "min": 10.0, "max": 20.0 },
+			"radius": { "min": 100.0, "max": 150.0 },
+			"offsetDelta": { "min": 10.0, "max": 30.0 },
+			"offsetTime": { "min": 2.0, "max": 7.0 }
+		}
+	},
+	"bubble": {
+		"radius": 50.0,
+		"lifeTime": 0.0,
+		"skins": 1,
+		"mass": 200,
+		"massMax": 1000,
+		"sizeFactor": { "min": 0.6, "max": 1.0 },
+		"speedFactor": { "min": 0.8, "max": 1.4 },
+		"deadFoodRate": 0.4,
+		"deadFoodCountMax": 15,
+		"deadFoodRadiusFactor": 2.0,
+		"deadFoodRadiusPower": 3.0,
+		"bigFactor": 2.0,
+		"bigFoodFactor": 4.0,
+		"velocity": 200.0,
+		"health": 6.0,
+		"damage": { "min": 1.0, "max": 0.5 },
+		"damping": 0.4,
+		"restitution": 1.2,
+		"damageCooldown": 0.5,
+		"mouthOffsetFactor": 3.0,
+		"animationSpeed": 2.0
+	},
+	"crown": {
+		"radius": 50.0,
+		"lifeTime": 30.0,
+		"mass": 300,
+		"pickUpDelay": 0.5,
+		"clearRadius": 50.0
+	},
+	"bonus": {
+		"radius": 50.0,
+		"lifeTime": 120.0,
+		"mass": 100,
+		"bigFactor": 2.0,
+		"bigTimeFactor": 5.0
+	},
+	"portal": { "radius": 100.0, "lifeTime": 30.0, "counter": 10 },
+	"jujaPlayer": {
+		"radius": 25.0,
+		"lifeTime": 0.0,
+		"skins": 5,
+		"mass": 1,
+		"massMax": 2000,
+		"sizeFactor": { "min": 1.0, "max": 1.0 },
+		"speedFactor": { "min": 1.0, "max": 1.0 },
+		"deadFoodRate": 0.5,
+		"deadFoodCountMax": 15,
+		"deadFoodRadiusFactor": 1.0,
+		"deadFoodRadiusPower": 3.0,
+		"bigFactor": 1.0,
+		"bigFoodFactor": 1.0,
+		"velocity": 80.0,
+		"acceleration": 241.5,
+		"damping": 1.0,
+		"accelerationDamping": 2.0,
+		"dampingX": 5.0,
+		"velocityXMin": 0.0,
+		"angularVelocity": 2.49997,
+		"angularDamping": 8.0,
+		"angularStiffness": 20.0,
+		"angularTorque": 20.0,
+		"holdFactor": 1.0,
+		"fastAttr": {
+			"velocity": 400.0,
+			"acceleration": 1001.25,
+			"damping": 0.5,
+			"accelerationDamping": 2.0,
+			"dampingX": 1.5,
+			"velocityXMin": 50.0,
+			"angularVelocity": 5.99994,
+			"angularDamping": 10.0,
+			"angularStiffness": 80.0,
+			"angularTorque": 60.0,
+			"holdFactor": 0.0
+		},
+		"brakeDamping": 5.0,
+		"turnedDamping": 5.0,
+		"bumpImpulse": { "min": 80.0, "max": 90.0 },
+		"moveRadius": { "min": 200.0, "max": 200.0 },
+		"moveEccentricity": 0.25,
+		"scaredRadius": { "min": 1000.0, "max": 1000.0 },
+		"restTime": { "min": 5.0, "max": 5.0 },
+		"sightRadius": { "min": 100.0, "max": 500.0 },
+		"sightSectorDot": { "min": 0.0, "max": 0.0 },
+		"wayPointOffset": 50.0,
+		"eatingTime": 0.1,
+		"hungryRate": 0.3,
+		"foodDistance": 200.0,
+		"foodDistanceValue": 200.0,
+		"foodDistanceWalking": 20.0,
+		"foodDistanceFlying": 50.0,
+		"bigIdleRate": 0.1,
+		"riseTime": 1.0,
+		"riseHalfTime": 0.25,
+		"setTime": 1.0,
+		"setHalfTime": 0.5,
+		"fallTime": 0.5,
+		"dampingTime": 0.5,
+		"unMin": 100.0,
+		"turnDot": 0.7,
+		"turnVelocity": 500.0,
+		"restitution": 1.0,
+		"turnRestitution": 0.2,
+		"walkRestitution": 0.5,
+		"borderRestitution": 0.7,
+		"bumpEnergy": { "min": 10.0, "max": 20.0 },
+		"turnedTime": { "min": 300.0, "max": 300.0 },
+		"boostedAttr": {
+			"velocity": 900.0,
+			"acceleration": 6393.5498,
+			"damping": 0.1,
+			"accelerationDamping": 7.0,
+			"dampingX": 2.0,
+			"velocityXMin": 50.0,
+			"angularVelocity": 5.99994,
+			"angularDamping": 10.0,
+			"angularStiffness": 80.0,
+			"angularTorque": 60.0,
+			"holdFactor": 0.0
+		},
+		"eatingSectorDot": 0.0,
+		"viewRadius": 600,
+		"viewRadiusFlying": 1200,
+		"viewRadiusBoosted": 1500,
+		"viewRadiusTau": 0.05,
+		"tapGain": { "min": 10.0, "max": 25.0 },
+		"energyChargeBoost": 2.0
+	},
+	"gollum": {
+		"radius": 30.0,
+		"lifeTime": 30.0,
+		"skins": 1,
+		"mass": 5000,
+		"massMax": 15000,
+		"sizeFactor": { "min": 0.9, "max": 1.0 },
+		"speedFactor": { "min": 0.8, "max": 1.4 },
+		"deadFoodRate": 0.5,
+		"deadFoodCountMax": 15,
+		"deadFoodRadiusFactor": 1.0,
+		"deadFoodRadiusPower": 3.0,
+		"bigFactor": 2.0,
+		"bigFoodFactor": 1.0,
+		"velocity": 100.0,
+		"acceleration": 201.0,
+		"damping": 1.0,
+		"accelerationDamping": 1.0,
+		"dampingX": 1.0,
+		"velocityXMin": 0.0,
+		"angularVelocity": 2.49997,
+		"angularDamping": 8.0,
+		"angularStiffness": 20.0,
+		"angularTorque": 20.0,
+		"holdFactor": 1.0,
+		"fastAttr": {
+			"velocity": 450.0,
+			"acceleration": 901.0,
+			"damping": 1.0,
+			"accelerationDamping": 1.0,
+			"dampingX": 1.0,
+			"velocityXMin": 0.0,
+			"angularVelocity": 3.99996,
+			"angularDamping": 10.0,
+			"angularStiffness": 40.0,
+			"angularTorque": 40.0,
+			"holdFactor": 1.0
+		},
+		"brakeDamping": 5.0,
+		"turnedDamping": 5.0,
+		"bumpImpulse": { "min": 80.0, "max": 90.0 },
+		"moveRadius": { "min": 200.0, "max": 400.0 },
+		"moveEccentricity": 0.25,
+		"scaredRadius": { "min": 500.0, "max": 1000.0 },
+		"restTime": { "min": 3.0, "max": 5.0 },
+		"sightRadius": { "min": 1000.0, "max": 1050.0 },
+		"sightSectorDot": { "min": -1.0, "max": -1.0 },
+		"wayPointOffset": 50.0,
+		"eatingTime": 4.0,
+		"hungryRate": 0.0,
+		"foodDistance": 200.0,
+		"foodDistanceValue": 200.0,
+		"foodDistanceWalking": 20.0,
+		"foodDistanceFlying": 50.0,
+		"bigIdleRate": 0.1,
+		"counter": 10,
+		"massMin": 2000,
+		"hungryTime": { "min": 13.0, "max": 17.0 },
+		"accelerationRadius": 500.0,
+		"jumpRadius": 150.0,
+		"startSegment": -3,
+		"startSegmentFlag": 2,
+		"startSegmentFactor": 2.8,
+		"segmentDelta": 4,
+		"crawlDelay": 4.0,
+		"crawlStep": { "min": 30.0, "max": 30.0 },
+		"throwRadius": { "min": 300.0, "max": 500.0 },
+		"throwCooldown": 3.0,
+		"speedIncr": 1.0,
+		"massDecr0": 2.0,
+		"massDecr": 1.0,
+		"massDecrTime": 10.0
+	},
+	"pet": {
+		"radius": 25.0,
+		"lifeTime": 0.0,
+		"skins": 5,
+		"mass": 100,
+		"massMax": 500,
+		"sizeFactor": { "min": 0.7, "max": 1.1 },
+		"speedFactor": { "min": 0.8, "max": 1.4 },
+		"deadFoodRate": 0.5,
+		"deadFoodCountMax": 15,
+		"deadFoodRadiusFactor": 1.5,
+		"deadFoodRadiusPower": 2.0,
+		"bigFactor": 2.0,
+		"bigFoodFactor": 4.0,
+		"velocity": 160.0,
+		"acceleration": 321.0,
+		"damping": 1.0,
+		"accelerationDamping": 1.0,
+		"dampingX": 5.0,
+		"velocityXMin": 0.0,
+		"angularVelocity": 2.49997,
+		"angularDamping": 8.0,
+		"angularStiffness": 20.0,
+		"angularTorque": 20.0,
+		"holdFactor": 1.0,
+		"fastAttr": {
+			"velocity": 400.0,
+			"acceleration": 801.0,
+			"damping": 1.0,
+			"accelerationDamping": 1.0,
+			"dampingX": 2.0,
+			"velocityXMin": 0.0,
+			"angularVelocity": 3.99996,
+			"angularDamping": 10.0,
+			"angularStiffness": 40.0,
+			"angularTorque": 40.0,
+			"holdFactor": 1.0
+		},
+		"brakeDamping": 5.0,
+		"turnedDamping": 5.0,
+		"bumpImpulse": { "min": 80.0, "max": 90.0 },
+		"moveRadius": { "min": 400.0, "max": 800.0 },
+		"moveEccentricity": 1.0,
+		"scaredRadius": { "min": 700.0, "max": 1400.0 },
+		"restTime": { "min": 0.1, "max": 0.2 },
+		"sightRadius": { "min": 400.0, "max": 800.0 },
+		"sightSectorDot": { "min": -0.2, "max": -0.8 },
+		"wayPointOffset": 30.0,
+		"eatingTime": 1.0,
+		"hungryRate": 1.0,
+		"foodDistance": 150.0,
+		"foodDistanceValue": 20.0,
+		"foodDistanceWalking": 20.0,
+		"foodDistanceFlying": 50.0,
+		"bigIdleRate": 0.1,
+		"riseTime": 1.0,
+		"riseHalfTime": 0.25,
+		"setTime": 1.0,
+		"setHalfTime": 0.5,
+		"fallTime": 0.5,
+		"dampingTime": 0.1,
+		"unMin": 100.0,
+		"turnDot": 0.7,
+		"turnVelocity": 500.0,
+		"restitution": 1.0,
+		"turnRestitution": 0.2,
+		"walkRestitution": 0.5,
+		"borderRestitution": 1.0,
+		"bumpEnergy": { "min": 10.0, "max": 20.0 },
+		"turnedTime": { "min": 5.0, "max": 7.0 },
+		"boostedAttr": {
+			"velocity": 1800.0,
+			"acceleration": 3601.0,
+			"damping": 1.0,
+			"accelerationDamping": 1.0,
+			"dampingX": 2.0,
+			"velocityXMin": 0.0,
+			"angularVelocity": 5.99994,
+			"angularDamping": 10.0,
+			"angularStiffness": 80.0,
+			"angularTorque": 60.0,
+			"holdFactor": 1.0
+		},
+		"spawnDelay": 1.0,
+		"spawnDelayDelta": 0.5,
+		"waypointRadius": 200.0,
+		"waypointTime": { "min": 10.0, "max": 20.0 },
+		"returnRadius": 1500.0,
+		"returnRadiusOff": 200.0,
+		"throttleRadius": 800.0,
+		"attackRadius": 600.0,
+		"targetAhead": 50.0
+	},
+	"mainWorld": {
+		"map": "main.map",
+		"skin": 0,
+		"snakesMax": 500,
+		"foodDensity": 20,
+		"juja": {
+			"enabled": true,
+			"counterMax": 500,
+			"generationPeriod": 0.1,
+			"bigRate": 0
+		},
+		"slug": {
+			"enabled": true,
+			"counterMax": 1200,
+			"generationPeriod": 0.025,
+			"bigRate": 0
+		},
+		"bubble": {
+			"enabled": true,
+			"counterMax": 100,
+			"generationPeriod": 0.6,
+			"bigRate": 0
+		},
+		"greenBubble": {
+			"enabled": true,
+			"counterMax": 200,
+			"generationPeriod": 0.3,
+			"bigRate": 0
+		},
+		"gollum": { "enabled": false, "counterMax": 50, "generationPeriod": 0.1 },
+		"snowBubbleRate": 0.25,
+		"friendly": false
+	},
+	"dungeons": {
+		"playersMax": 100,
+		"playersMin": 10,
+		"startTime": { "min": 220.0, "max": 300.0 },
+		"lifeTime": 150,
+		"finishTime": 10,
+		"escapeTimeAdd": 3,
+		"spawnRadiusFactor": { "min": 0.6, "max": 0.8 },
+		"spawnIterations": 40,
+		"portalRadiusFactor": 0.3,
+		"portalReserve": 7,
+		"portalIterations": 50,
+		"dungeons": [
+			{
+				"map": "dungeonSlug.map",
+				"skin": 5,
+				"snakesMax": 0,
+				"foodDensity": 20,
+				"juja": {
+					"enabled": false,
+					"counterMax": 0,
+					"generationPeriod": 0.1,
+					"bigRate": 0
+				},
+				"slug": {
+					"enabled": true,
+					"counterMax": 1200,
+					"generationPeriod": 0.5,
+					"bigRate": 100
+				},
+				"bubble": {
+					"enabled": false,
+					"counterMax": 0,
+					"generationPeriod": 0.6,
+					"bigRate": 0
+				},
+				"greenBubble": {
+					"enabled": false,
+					"counterMax": 0,
+					"generationPeriod": 0.3,
+					"bigRate": 0
+				},
+				"gollum": { "enabled": true, "counterMax": 30, "generationPeriod": 0.1 },
+				"snowBubbleRate": 0.0,
+				"friendly": false,
+				"weight": 100,
+				"enabled": true,
+				"label": "s"
+			},
+			{
+				"map": "dungeonBubble.map",
+				"skin": 6,
+				"snakesMax": 0,
+				"foodDensity": 20,
+				"juja": {
+					"enabled": false,
+					"counterMax": 0,
+					"generationPeriod": 0.1,
+					"bigRate": 0
+				},
+				"slug": {
+					"enabled": false,
+					"counterMax": 0,
+					"generationPeriod": 0.025,
+					"bigRate": 0
+				},
+				"bubble": {
+					"enabled": true,
+					"counterMax": 50,
+					"generationPeriod": 0.6,
+					"bigRate": 20
+				},
+				"greenBubble": {
+					"enabled": true,
+					"counterMax": 100,
+					"generationPeriod": 0.3,
+					"bigRate": 20
+				},
+				"gollum": { "enabled": false, "counterMax": 0, "generationPeriod": 3.0 },
+				"snowBubbleRate": 0.0,
+				"friendly": false,
+				"weight": 100,
+				"enabled": true,
+				"label": "b"
+			},
+			{
+				"map": "dungeonJuja.map",
+				"skin": 7,
+				"snakesMax": 0,
+				"foodDensity": 20,
+				"juja": {
+					"enabled": true,
+					"counterMax": 250,
+					"generationPeriod": 0.1,
+					"bigRate": 20
+				},
+				"slug": {
+					"enabled": false,
+					"counterMax": 0,
+					"generationPeriod": 0.025,
+					"bigRate": 0
+				},
+				"bubble": {
+					"enabled": false,
+					"counterMax": 0,
+					"generationPeriod": 0.6,
+					"bigRate": 0
+				},
+				"greenBubble": {
+					"enabled": false,
+					"counterMax": 0,
+					"generationPeriod": 0.3,
+					"bigRate": 0
+				},
+				"gollum": { "enabled": false, "counterMax": 0, "generationPeriod": 3.0 },
+				"snowBubbleRate": 0.0,
+				"friendly": true,
+				"weight": 100,
+				"enabled": true,
+				"label": "j"
+			}
+		],
+		"food": {
+			"total": 250000,
+			"circles": 150,
+			"radius": { "min": 100.0, "max": 150.0 },
+			"size": { "min": 40.0, "max": 80.0 },
+			"worldRadiusFactor": 0.7,
+			"addIterations": 20,
+			"cellSizeMin": 5
+		}
+	},
+	"accountRemoveDelayDays": 0,
+	"ticketTime": 60.0,
+	"lastOnlineDelta": 300,
+	"longPingDistance": 10000.0,
+	"excludedEvents": [ "networkError_", "battleError" ],
+	"smtp": {
+		"fromNameEn": "LittleBigSnake",
+		"confirm": {
+			"subject": {
+				"ar": "تأكيد التسجيل",
+				"cn": "注册确认",
+				"de": "Registrierungsbestätigung",
+				"en": "Confirmation of registration",
+				"es": "Confirmación de registro",
+				"fr": "Confirmation d'inscription",
+				"hi": "पंजीकरण की पुष्टि",
+				"id": "Konfirmasi pendaftaran",
+				"jp": "登録の確認",
+				"km": "ការបញ្ជាក់ពីការចុះឈ្មោះ",
+				"kr": "등록 확인",
+				"mx": "Confirmación de registro",
+				"my": "Sahkan pendaftaran",
+				"pl": "Potwierdzenie rejestracji",
+				"pt": "Confirmação de registro",
+				"ru": "Подтверждение регистрации",
+				"ta": "Kumpirmasyon ng pagrehistro",
+				"th": "การยืนยันการลงทะเบียน",
+				"tr": "Kayıt onayı",
+				"vi": "Xác nhận đăng ký"
+			},
+			"body": {
+				"ar": "تم اختيار هذا البريد الإلكتروني عند تسجيل حساب في لعبة Little Big Snake.\n\n يُرجى اتباع الرابط لتأكيد تسجيل الثعبان باسم {}\n{}\n\n إذا كنت لا تفهم ما يعنيه هذا الخطاب، فاحذفه وحسب.",
+				"cn": "此电子邮件仅供《小大蛇》游戏帐户注册之用。\n\n请点击此链接确认蛇{}\n{}的注册信息\n\n如非你本人操作，请删除此电子邮件。",
+				"de": "Diese E-Mail wurde bei der Registrierung zum Spiel Little Big Snake angegeben.\n\nUm die Registrierung der Schlange {} abzuschließen, folge bitte diesem Link:\n{}\n\nFalls du diese E-Mail irrtümlicherweise erhalten hast, kannst du sie einfach löschen.",
+				"en": "This E-mail was specified when registering an account in the game Little Big Snake.\n\nPlease follow the link to confirm the registration of the snake by name {}\n{}\n\nIf you do not understand what is being said, then just delete this letter.",
+				"es": "Esta dirección de correo se ha proporcionado durante el registro de una cuenta en el juego Little Big Snake.\n\nHaz clic en el enlace para confirmar el registro de la serpiente llamada {}\n{}\n\nSi no sabes por qué has recibido este mensaje o no sabes de qué va todo esto, elimínalo sin más.",
+				"fr": "Cet email a été utilisé lors de l'inscription d'un compte au jeu Little Big Snake.\n\nVeuillez suivre ce lien pour confirmer l'inscription du serpent répondant au nom de {}\n{}\n\nSi vous ne comprenez pas la situation, contentez-vous d'ignorer ce message.",
+				"hi": "'छोटा-मोटा सांप' गेम में एक खाता पंजीकृत करते समय यह ईमेल दिया गया था.\n\nकृपया {} नाम वाले सांप के पंजीकरण की पुष्टि करने के लिए लिंक पर जाएं\n{}\n\nअगर आप नहीं समझ पा रहे कि क्या बात की जा रही है, तो इस ईमेल को मिटा दें.",
+				"id": "Email ini ditetapkan ketika mendaftarkan sebuah akun di game Little Big Snake.\n\nMohon ikuti tautan untuk mengonfirmasi pendaftaran ular dengan nama {}\n{}\n\nJika kamu tidak memahami isi email ini, mohon hapus saja.",
+				"jp": "このメールはゲーム「リトルビッグスネーク」のアカウント登録を確認するためのものです。\n\nリンクをクリックすると  {} という名前のヘビの登録が完了します。\n{}\n\nもしこのメールに心当たりがない場合は、何もせずにこのメールを削除してください。",
+				"km": "អ៉ីម៉េលនេះត្រូវបានកំណត់ហើយ នៅពេលចុះឈ្មោះគណនីនៅក្នុងហ្គេមពស់យក្ស។ \n\n សូមអនុវត្តតាមតំណរភ្ជាប់នេះដើម្បីបញ្ជាក់ពីការចុះឈ្មោះពស់នេះដោយឈ្មោះ {}\n{}\n\n ប្រសិនបើអ្នកមិនយល់ពីអ្វីដែលគេកំពុងនិយាយ អញ្ចឹងសូមលុបលិខិតនេះចោលចុះ។",
+				"kr": "이 이메일은 리틀 빅 스네이크 게임의 계정 등록 중에 지정됐습니다.\n\n다음 링크를 방문해서 {}(이)라는 이름의 뱀 등록을 확인해주세요:\n{}\n\n무슨 내용인지 모르겠다면 이 이메일을 그냥 삭제해 주세요.",
+				"mx": "Se especificó este correo electrónico durante el registro de una cuenta en el juego Little Big Snake.\n\nSelecciona el vínculo para confirmar el registro de la serpiente llamada {}\n{}\n\nSi no entiendes de qué se trata todo esto, puedes borrar este mensaje sin problemas.",
+				"my": "E-mel ini telah dimasukkan ketika mendaftarkan akaun dalam permainan Ular Cilik Besar.\n\nSila ikuti pautan untuk mengesahkan pendaftaran ular bernama {}\n{}\n\nJika anda tidak faham apa maksud e-mel ini, sila padamkan e-mel ini.",
+				"pl": "Ten adres e-mail został użyty do zarejestrowania konta w grze Mały Wielki Wąż.\n\nSkorzystaj z zamieszczonego w niej linka, aby potwierdzić rejestrację węża o imieniu {}\n{}\n\nJeżeli nie wiesz, o co chodzi w tej wiadomości, po prostu ją usuń.",
+				"pt": "Este endereço de e-mail foi fornecido durante o registro de uma conta do Little Big Snake.\n\nAcesse o link para confirmar o registro da serpente {}:\n{}\n\nSe você recebeu esta mensagem por engano ou não entende do que se trata, basta somente excluí-la.",
+				"ru": "Этот E-mail был указан при регистрации учётной записи в игре Little Big Snake.\n\nПерейдите по ссылке, чтобы подтвердить регистрацию змеи по имени {}\n{}\n\nЕсли Вы не понимаете о чём идёт речь, то просто удалите это письмо.",
+				"ta": "Ibinigay ang E-mail na ito nang magrehistro ng isang account sa larong Little Big Snake.\n\nPakisundan ang link para kumpimahin ang pagrehistro sa ahas sa pangalang {}\n{}\n\nKung hindi mo nauunawaan ang mga bagay na binabanggit sa email na ito, paki-delete na lang ng liham na ito.",
+				"th": "นี่คืออีเมลที่ระบบจะส่งให้คุณในขณะที่คุณได้ลงทะเบียนในเกมงูน้อยใจแกร่ง \n\nโปรดเข้าไปตามลิงก์เพื่อยืนยันการลงทะเบียนงูที่มีชื่อว่า {}\n{}\n\nในกรณีที่คุณไม่เข้าใจว่าอีเมลนี้เกี่ยวข้องกับอะไร โปรดลบอีเมลนี้",
+				"tr": "Little Big Snake oyununa kayıt olurken bu e-posta adresi belirtildi.\n\nLütfen bağlantıyı izleyerek {}\n{} isimli yılanın kaydına onay ver.\n\nBunun ne olduğuyla alakalı hiçbir fikrin yoksa bu e-postayı silmen yeterli.",
+				"vi": "E-mail này đã được chỉ định khi đăng ký tài khoản trong trò chơi Rắn Nhỏ Rắn Lớn.\n\nVui lòng truy cập liên kết này để xác nhận đăng ký con rắn có tên {}\n{}\n\nNếu bạn không hiểu email này nói về điều gì, bạn chỉ cần xóa email này đi."
+			}
+		},
+		"remember": {
+			"subject": {
+				"ar": "استعادة كلمة المرور",
+				"cn": "找回密码",
+				"de": "Passwort-Wiederherstellung",
+				"en": "Password recovery",
+				"es": "Recuperación de contraseña",
+				"fr": "Récupération de mot de passe",
+				"hi": "पासवर्ड वापस पाना",
+				"id": "Pemulihan kata sandi",
+				"jp": "パスワードリカバリー",
+				"km": "ការទាញយកពាក្យសម្ងាត់មកវិញ",
+				"kr": "암호 복구",
+				"mx": "Recuperación de contraseña",
+				"my": "Pemulihan kata laluan",
+				"pl": "Odzyskiwanie hasła",
+				"pt": "Recuperação de senha",
+				"ru": "Восстановление пароля",
+				"ta": "Pag-recover ng password",
+				"th": "กู้คืนรหัสผ่าน",
+				"tr": "Şifre kurtarma",
+				"vi": "Khôi phục mật khẩu"
+			},
+			"body": {
+				"ar": "تلقينا طلبًا منك بتغيير كلمة المرور في لعبة Little Big Snake للثعبان {}.\n\nلتعيين كلمة مرور جديدة، انتقل إلى :\n{}\n\nإذا تلقيت هذه الرسالة الإلكترونية عن طريق الخطأ ولا تفهم ما تعنيه، فاحذفها وحسب.",
+				"cn": "我们收到了《小大蛇》游戏中蛇{}的密码修改申请。\n\n要设置新的帐户密码，请前往：\n{}\n\n如非你本人操作，请删除此电子邮件。",
+				"de": "Wir haben von dir eine Anfrage zur Änderung des Passworts für die Schlange {} aus dem Spiel Little Big Snake erhalten.\n\nUm ein neues Passwort für dein Spielkonto festzulegen, folge bitte diesem Link:\n{}\n\nFalls du diese E-Mail irrtümlicherweise erhalten hast, kannst du sie einfach löschen.",
+				"en": "We received an application from you to change the password in the game Little Big Snake for the snake {}.\n\nTo set a new password for your account, go to:\n{}\n\nIf you received this email in error or do not understand , what is it about, then just delete it.",
+				"es": "Hemos recibido tu solicitud de cambio de contraseña para la serpiente llamada {} en el juego Little Big Snake.\n\nPara cambiar la contraseña de tu cuenta, ve a:\n{}\n\nSi has recibido este mensaje por error o no sabes de qué va todo esto, elimínalo sin más.",
+				"fr": "Nous venons de recevoir une demande de changement de mot de passe du jeu Little Big Snake pour le serpent {}.\n\nPour changer de mot de passe, rendez-vous sur :\n{}\n\nSi vous avez reçu cet e-mail par erreur ou que vous ne comprenez pas la situation, contentez-vous d'ignorer ce message.",
+				"hi": "हमें आपसे 'छोटा-मोटा सांप' गेम में {} नाम वाले सांप के लिए पासवर्ड बदलने का आवेदन मिला है.\n\nअपने खाते के लिए एक नया पासवर्ड सेट करने के लिए यहां जाएं:\n\nअगर आपको यह ईमेल गलती से मिला है या आप नहीं जानते कि यह किस चीज़ के बारे में है, तो इसे मिटा दें.",
+				"id": "Kami menerima permintaan darimu untuk mengubah kata sandi dalam game Little Big Snake untuk ular {}.\n\nUntuk menetapkan kata sandi baru untuk akunmu, buka:\n{}\n\nJika kamu menerima email ini secara keliru atau tidak memahami isinya, mohon hapus email ini.",
+				"jp": "ゲーム「リトルビッグスネーク」の {} という名前のヘビのパスワードを変更したいというリクエストを受け取りました。\n\n新しいパスワードを設定する場合は以下のリンクへどうぞ:\n{}\n\nもしこのメールに心当たりがない場合は、何もせずにこのメールを削除してください。",
+				"km": "យើងបានទទួលពាក្យស្នើសុំមួយពីអ្នកក្នុងការផ្លាស់ប្តូរពាក្យសម្ងាត់ក្នុងហ្គេមពស់យក្សសម្រាប់ពស់{}។ \n\n ដើម្បីកំណត់ពាក្យសម្ងាត់ថ្មីសម្រាប់គណនីរបស់អ្នក សូមចូលទៅកាន់៖\n{}\n\n ប្រសិនបើអ្នកទទួលបានអ៉ីម៉េលនេះដោយកំហុសឆ្គង ឬ ប្រសិនបើអ្នកមិនយល់ថាតើវាជាអ្វី អញ្ចឹងសូមលុបវាចោលចុះ។",
+				"kr": "리틀 빅 스네이크 게임에서 {}(이)라는 이름의 뱀에 대해 암호 변경 요청을 받았습니다.\n\n계정에 새로운 암호를 설정하려면 다음 링크를 방문하세요:\n{}\n\n이 이메일을 오류로 인해 받았거나 무슨 내용인지 이해하지 못하겠다면, 이 이메일을 그냥 삭제해 주세요.",
+				"mx": "Hemos recibido una solicitud de tu parte para cambiar la contraseña en el juego Little Big Snake para la serpiente llamada {}.\n\nSi quieres configurar una contraseña nueva para tu cuenta, visita \n{}\n\nSi recibiste este correo por error o no entiendes de qué se trata, puedes borrarlo sin problemas.",
+				"my": "Kami menerima permohonan daripada anda untuk menukar kata laluan permainan Ular Cilik Besar untuk ular {}.\n\nUntuk menetapkan kata laluan baharu untuk akaun anda, pergi ke:\n{}\n\nSekiranya anda menerima e-mel ini secara tidak sengaja atau tidak faham tujuannya, sila padamkan e-mel ini.",
+				"pl": "Otrzymaliśmy od ciebie zgłoszenie z prośbą o zmianę hasła w grze Mały Wielki Wąż, z którego korzysta {}.\n\nW celu ustawienia nowego hasła do twojego konta, przejdź tutaj:\n{}\n\nJeśli uważasz, że ta wiadomość dotarła do ciebie przez pomyłkę lub nie wiesz, o co w niej chodzi, po prostu ją usuń.",
+				"pt": "Nós recebemos sua solicitação de alteração de senha do Little Big Snake para a serpente {}.\n\nPara definir uma nova senha para a sua conta, acesse:\n{}\n\nSe você recebeu esta mensagem por engano ou não entende do que se trata, basta somente excluí-la.",
+				"ru": "Мы получили от Вас заявку на смену пароля в игре Little Big Snake для змеи {}.\n\nДля установления нового пароля к Вашей учётной записи перейдите по ссылке:\n{}\n\nЕсли Вы получили это письмо по ошибке или не понимаете, о чём идёт речь, то просто удалите его.",
+				"ta": "Nakatanggap kami ng aplikasyon mula sa iyo na palitan ang password sa larong Little Big Snake para sa ahas na {}.\n\nPara magtakda ng bagong password para sa iyong account, pumunta sa:\n{}\n\nKung hindi mo dapat natanggap ang email na ito o hindi mo nauunawaan kung para saan ito, paki-delete na lang nito.",
+				"th": "เราได้รับคำขอจากคุณเพื่อเปลี่ยนรหัสผ่านในเกมงูน้อยใจแกร่งสำหรับงูที่มีชื่อว่า {}\n\nในการตั้งค่ารหัสผ่านสำหรับบัญชีของคุณ โปรดไปที่:\n{}\n\n ในกรณีที่คุณได้รับอีเมลฉบับนี้ด้วยความผิดพลาด หรือไม่เข้าใจว่าอีเมลนี้เกี่ยวข้องกับอะไร โปรดลบอีเมลนี้",
+				"tr": "Little Big Snake oyununda {} adlı yılan için senden bir şifre değiştirme talebi aldık. Hesabına yeni bir şifre oluşturmak için lütfen şuraya git:\n{}\n\nEğer bu postayı bir hata sonucu aldıysan veya ne olduğuyla alakalı hiçbir fikrin yoksa silmen yeterli.",
+				"vi": "Chúng tôi đã nhận được yêu cầu từ bạn để thay đổi mật khẩu trong trò chơi Rắn Nhỏ Rắn Lớn cho con rắn {}.\n\nĐể đặt mật khẩu mới cho tài khoản của bạn, hãy truy cập:\n{}\n\nNếu bạn nhận nhầm email này hoặc không hiểu email này có mục đích gì và có tác dụng gì, bạn chỉ cần xóa email này đi."
+			}
+		}
+	},
+	"events": [
+		{ "name": "none", "startTime": 0, "finishTime": 0 },
+		{ "name": "christmas", "startTime": 1733875200, "finishTime": 1738368000 },
+		{ "name": "easter", "startTime": 0, "finishTime": 0 },
+		{ "name": "halloween", "startTime": 1760911200, "finishTime": 1763157600 },
+		{ "name": "x2 pets", "startTime": 1756332000, "finishTime": 1757887200 }
+	],
+	"reward": {
+		"placePercent": 5,
+		"crownPercent": 3,
+		"bigPercent": 8,
+		"smallPercent": 2,
+		"slugPercent": 0.03,
+		"jujaPercent": 1.0,
+		"bubblePercent": 0.3,
+		"lairPercent": 50,
+		"reincarnationPercent": 50,
+		"bigMass": 10000,
+		"crownMax": 100,
+		"bigMax": 100,
+		"smallMax": 200,
+		"slugMax": 9999,
+		"jujaMax": 100,
+		"bubbleMax": 300,
+		"jujaFrag": 150
+	},
+	"levels": {
+		"exps": [ 150, 400, 700, 1000 ],
+		"ratingBonuses": [
+			{ "level": 5, "bonus": 10.0 },
+			{ "level": 7, "bonus": 20.0 },
+			{ "level": 9, "bonus": 30.0 },
+			{ "level": 11, "bonus": 40.0 },
+			{ "level": 13, "bonus": 50.0 },
+			{ "level": 15, "bonus": 55.0 },
+			{ "level": 17, "bonus": 60.0 },
+			{ "level": 19, "bonus": 65.0 },
+			{ "level": 23, "bonus": 70.0 },
+			{ "level": 27, "bonus": 75.0 },
+			{ "level": 31, "bonus": 80.0 },
+			{ "level": 40, "bonus": 85.0 },
+			{ "level": 50, "bonus": 90.0 },
+			{ "level": 60, "bonus": 95.0 },
+			{ "level": 80, "bonus": 100.0 }
+		],
+		"goldBonuses": [
+			{ "level": 4, "bonus": 10.0 },
+			{ "level": 6, "bonus": 20.0 },
+			{ "level": 8, "bonus": 30.0 },
+			{ "level": 10, "bonus": 40.0 },
+			{ "level": 12, "bonus": 50.0 },
+			{ "level": 14, "bonus": 55.0 },
+			{ "level": 16, "bonus": 60.0 },
+			{ "level": 18, "bonus": 65.0 },
+			{ "level": 20, "bonus": 70.0 },
+			{ "level": 24, "bonus": 75.0 },
+			{ "level": 28, "bonus": 80.0 },
+			{ "level": 32, "bonus": 85.0 },
+			{ "level": 42, "bonus": 90.0 },
+			{ "level": 52, "bonus": 95.0 },
+			{ "level": 70, "bonus": 100.0 }
+		]
+	},
+	"chests": {
+		"chests": [
+			{
+				"type": "CT_WOODEN",
+				"counts": { "weights": [ 20, 80, 0, 0, 0, 0 ] },
+				"bubble": { "chance": 50.0, "value": { "min": 10.0, "max": 20.0 } },
+				"bubbleKeys": false,
+				"exp": 20,
+				"gold": 10,
+				"diamonds": { "chance": 20.0, "value": 1.0 },
+				"skins": [ 2.72, 0.84, 0.16 ]
+			},
+			{
+				"type": "CT_IRON",
+				"counts": { "weights": [ 0, 20, 70, 10, 0, 0 ] },
+				"bubble": { "chance": 100.0, "value": { "min": 15.0, "max": 20.0 } },
+				"bubbleKeys": false,
+				"exp": 120,
+				"gold": 60,
+				"diamonds": { "chance": 20.0, "value": 3.0 },
+				"skins": [ 8.15, 2.51, 0.48 ]
+			},
+			{
+				"type": "CT_GOLD",
+				"counts": { "weights": [ 0, 0, 30, 70, 0, 0 ] },
+				"bubble": { "chance": 100.0, "value": { "min": 30.0, "max": 30.0 } },
+				"bubbleKeys": true,
+				"exp": 240,
+				"gold": 120,
+				"diamonds": { "chance": 100.0, "value": 3.0 },
+				"skins": [ 16.3, 5.02, 0.97 ]
+			},
+			{
+				"type": "CT_DIAMOND",
+				"counts": { "weights": [ 0, 0, 0, 0, 0, 100 ] },
+				"bubble": { "chance": 0.0, "value": { "min": 0.0, "max": 0.0 } },
+				"bubbleKeys": false,
+				"exp": 400,
+				"gold": 200,
+				"diamonds": { "chance": 100.0, "value": 30.0 },
+				"skins": [ 32.61, 10.03, 1.93 ]
+			},
+			{
+				"type": "CT_ROYAL",
+				"counts": { "weights": [ 0, 0, 0, 90, 10, 0 ] },
+				"bubble": { "chance": 0.0, "value": { "min": 0.0, "max": 0.0 } },
+				"bubbleKeys": false,
+				"exp": 300,
+				"gold": 150,
+				"diamonds": { "chance": 100.0, "value": 5.0 },
+				"skins": [ 21.74, 6.69, 1.29 ]
+			},
+			{
+				"type": "CT_RESOURCE_SMALL",
+				"counts": { "weights": [ 100, 0, 0, 0, 0, 0 ] },
+				"bubble": { "chance": 0.0, "value": { "min": 0.0, "max": 0.0 } },
+				"bubbleKeys": false,
+				"exp": 10,
+				"gold": 5,
+				"diamonds": { "chance": 100.0, "value": 0.0 },
+				"skins": [ 1.36, 0.42, 0.081 ]
+			},
+			{
+				"type": "CT_RESOURCE_BIG",
+				"counts": { "weights": [ 100, 0, 0, 0, 0, 0 ] },
+				"bubble": { "chance": 0.0, "value": { "min": 0.0, "max": 0.0 } },
+				"bubbleKeys": false,
+				"exp": 60,
+				"gold": 30,
+				"diamonds": { "chance": 100.0, "value": 2.0 },
+				"skins": [ 8.15, 6.0, 0.48 ]
+			},
+			{
+				"type": "CT_BUBBLE_BUFF",
+				"counts": { "weights": [ 100, 0, 0, 0, 0, 0 ] },
+				"bubble": { "chance": 100.0, "value": { "min": 15.0, "max": 30.0 } },
+				"bubbleKeys": false,
+				"exp": 0,
+				"gold": 0,
+				"diamonds": { "chance": 100.0, "value": 0.0 },
+				"skins": [ 0.0, 0.0, 0.0 ]
+			}
+		],
+		"chains": [
+			{
+				"chests": [ "CT_GOLD", "CT_GOLD", "CT_GOLD" ],
+				"bigResources": 12,
+				"smallResources": 0
+			},
+			{
+				"chests": [ "CT_GOLD", "CT_IRON", "CT_IRON" ],
+				"bigResources": 8,
+				"smallResources": 4
+			},
+			{
+				"chests": [ "CT_IRON", "CT_IRON", "CT_IRON" ],
+				"bigResources": 4,
+				"smallResources": 8
+			},
+			{
+				"chests": [ "CT_IRON", "CT_WOODEN", "CT_WOODEN" ],
+				"bigResources": 0,
+				"smallResources": 12
+			},
+			{
+				"chests": [ "CT_WOODEN", "CT_WOODEN", "CT_WOODEN" ],
+				"bigResources": 0,
+				"smallResources": 12
+			}
+		],
+		"packWeights": [ 20, 15, 10, 7, 5 ],
+		"resourceWeight": 10,
+		"chestDispersion": 25.0,
+		"resourceDispersion": 25.0,
+		"сountToDouble": 6,
+		"massByKeys": [
+			500, 2000, 5000, 10000, 15000, 20000, 25000, 30000, 35000, 40000, 500000000
+		],
+		"massFactors": [
+			1.0, 1.5, 1.5, 2.0, 2.0, 2.5, 2.5, 3.0, 3.0, 4.0, 4.0, 5.0, 5.0, 6.0, 7.0, 8.0, 8.0
+		],
+		"keysForAdCounters": [ 2, 3, 4, 5 ],
+		"keysForAdPerDay": 30,
+		"keysForAd": 20,
+		"firstGameKeys": 10,
+		"firstTrackKeys": 4,
+		"keysForChest": 10,
+		"crownPrice": 5,
+		"crownCutPrice": 1,
+		"crownsPerDay": 100,
+		"tracks": 6,
+		"bonusFactor": 1.0,
+		"offlineKeysPerDay": 500
+	},
+	"bonuses": {
+		"entomologist": { "value": 100.0, "value2": 1.0, "duration": 50.0 },
+		"eater": { "value": 50.0, "value2": 0.0, "duration": 40.0 },
+		"magnet": { "value": 250.0, "value2": 0.0, "duration": 50.0 },
+		"viewer": { "value": 20.0, "value2": 0.0, "duration": 30.0 },
+		"lightning": { "value": 20.0, "value2": 0.0, "duration": 30.0 }
+	},
+	"bubbleBuffs": {
+		"bubbleBuffs": [
+			{
+				"enabled": true,
+				"type": "BBT_GIANT",
+				"name": "giant",
+				"buffTime": 1800,
+				"bonusTime": 300,
+				"bonusValue": 2000
+			},
+			{
+				"enabled": true,
+				"type": "BBT_STICKER",
+				"name": "sticker",
+				"buffTime": 1800,
+				"bonusTime": 300,
+				"bonusValue": 0
+			},
+			{
+				"enabled": true,
+				"type": "BBT_JUMPER",
+				"name": "jumper",
+				"buffTime": 1800,
+				"bonusTime": 300,
+				"bonusValue": 0
+			},
+			{
+				"enabled": true,
+				"type": "BBT_GLUTTON",
+				"name": "glutton",
+				"buffTime": 1800,
+				"bonusTime": 300,
+				"bonusValue": 0
+			},
+			{
+				"enabled": false,
+				"type": "BBT_VIEWER",
+				"name": "viewer",
+				"buffTime": 1800,
+				"bonusTime": 300,
+				"bonusValue": 0
+			},
+			{
+				"enabled": false,
+				"type": "BBT_ENTOMOLOGIST",
+				"name": "",
+				"buffTime": 1800,
+				"bonusTime": 300,
+				"bonusValue": 0
+			},
+			{
+				"enabled": false,
+				"type": "BBT_KEY_KEEPER",
+				"name": "",
+				"buffTime": 1800,
+				"bonusTime": 300,
+				"bonusValue": 0
+			}
+		],
+		"bonusTime": 1800
+	},
+	"skills": {
+		"entomophagous": {
+			"values": [
+				5.0, 10.0, 16.0, 22.0, 28.0, 35.0, 42.0, 50.0, 58.0, 70.0, 85.0, 100.0
+			],
+			"priceFactor": 0.9,
+			"level": 3,
+			"id": 0
+		},
+		"metabolism": {
+			"values": [
+				5.0, 10.0, 16.0, 22.0, 28.0, 35.0, 42.0, 50.0, 58.0, 70.0, 85.0, 100.0
+			],
+			"priceFactor": 1.3,
+			"level": 2,
+			"id": 2
+		},
+		"magnetism": {
+			"values": [
+				5.0, 10.0, 16.0, 22.0, 28.0, 35.0, 42.0, 50.0, 58.0, 70.0, 85.0, 100.0
+			],
+			"priceFactor": 0.8,
+			"level": 7,
+			"id": 4
+		},
+		"energy": {
+			"values": [
+				5.0, 10.0, 16.0, 22.0, 28.0, 35.0, 42.0, 50.0, 58.0, 70.0, 85.0, 100.0
+			],
+			"priceFactor": 1.0,
+			"level": 1,
+			"id": 8
+		},
+		"view": {
+			"values": [ 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0 ],
+			"priceFactor": 1.1,
+			"level": 6,
+			"id": 6
+		},
+		"entomologistBook": {
+			"values": [
+				12.0, 24.0, 40.0, 56.0, 76.0, 96.0, 120.0, 148.0, 176.0, 232.0, 292.0, 360.0
+			],
+			"priceFactor": 0.8,
+			"level": 5,
+			"id": 1
+		},
+		"eaterBook": {
+			"values": [
+				12.5, 25.0, 40.0, 57.5, 77.5, 97.5, 120.0, 147.5, 177.5, 232.5, 290.0, 350.0
+			],
+			"priceFactor": 1.2,
+			"level": 4,
+			"id": 3
+		},
+		"magnetBook": {
+			"values": [
+				12.0, 24.0, 40.0, 56.0, 76.0, 96.0, 120.0, 148.0, 176.0, 232.0, 292.0, 360.0
+			],
+			"priceFactor": 0.7,
+			"level": 9,
+			"id": 5
+		},
+		"viewerBook": {
+			"values": [
+				13.4, 26.7, 40.0, 56.7, 76.7, 96.7, 120.0, 146.7, 180.0, 233.39999, 293.39999, 366.70001
+			],
+			"priceFactor": 1.0,
+			"level": 8,
+			"id": 7
+		},
+		"lightningBook": {
+			"values": [
+				13.4, 26.7, 40.0, 56.7, 76.7, 96.7, 120.0, 146.7, 180.0, 233.39999, 293.39999, 366.70001
+			],
+			"priceFactor": 0.9,
+			"level": 10,
+			"id": 9
+		},
+		"prices": [
+			50.0, 100.0, 150.0, 250.0, 500.0, 1000.0, 2000.0, 4000.0, 7000.0, 11000.0, 17000.0, 25000.0
+		]
+	},
+	"shop": {
+		"joinFriendPrice": 0,
+		"friendGroupSize": 5,
+		"teamSizeTime": 300,
+		"diamonds": [
+			{ "prices": [ 1.99, 1.99, 0.99 ], "count": 300 },
+			{ "prices": [ 3.99, 2.99, 1.99 ], "count": 720 },
+			{ "prices": [ 7.99, 5.99, 3.99 ], "count": 1600 },
+			{ "prices": [ 19.99, 15.99, 9.99 ], "count": 4600 },
+			{ "prices": [ 49.99, 39.99, 24.99 ], "count": 12000 },
+			{ "prices": [ 99.99, 79.99, 49.99 ], "count": 30000 }
+		],
+		"golds": [
+			{ "price": 50, "count": 425 },
+			{ "price": 500, "count": 5000 },
+			{ "price": 5000, "count": 57500 }
+		],
+		"subscriptions": [
+			{ "prices": [ 4.99, 3.99, 1.49 ], "months": 1 },
+			{ "prices": [ 19.99, 15.99, 5.99 ], "months": 12 }
+		],
+		"subscriptionsOld": [
+			{
+				"planIds": [ "VVWEzSaa", "peTYKvZ9" ],
+				"prices": [ 6.0, 6.0, 7.99, 7.99 ],
+				"months": 1
+			},
+			{
+				"planIds": [ "8N7wlE5R", "Cvpv3D75" ],
+				"prices": [ 15.0, 15.0, 19.49, 19.49 ],
+				"months": 3
+			},
+			{
+				"planIds": [ "BXsIebbd", "kXmKcwWB" ],
+				"prices": [ 39.0, 39.0, 38.99, 39.0 ],
+				"months": 12
+			}
+		],
+		"premiumPassPrice": { "prices": [ 5.99, 4.99, 1.99 ] },
+		"premiumPassDays": 30,
+		"buyVipDiamonds": 300,
+		"dailyDiamonds": 90,
+		"offers": [
+			{
+				"enabled": true,
+				"id": 20,
+				"title": {
+					"ru": "Премиальный старт",
+					"en": "Premium Start"
+				},
+				"count": 1,
+				"gold": 5600,
+				"diamonds": 800,
+				"exp": 0,
+				"premium": 0,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 2,
+				"currency": { "prices": [ 1.99, 1.99, 0.99 ] },
+				"discount": 80.1,
+				"requiredId": 0,
+				"duration": 1,
+				"cooldown": 3,
+				"weight": 100,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 21,
+				"title": { "ru": "Набор сталкера", "en": "Stalker's Set" },
+				"count": 1,
+				"gold": 17000,
+				"diamonds": 0,
+				"exp": 0,
+				"premium": 7,
+				"ordinary": 2,
+				"rare": 2,
+				"epic": 1,
+				"currency": { "prices": [ 3.99, 2.99, 1.99 ] },
+				"discount": 71.5,
+				"requiredId": 20,
+				"duration": 1,
+				"cooldown": 3,
+				"weight": 100,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 22,
+				"title": {
+					"ru": "Неделя приключений",
+					"en": "Adventures week"
+				},
+				"count": 1,
+				"gold": 20000,
+				"diamonds": 2500,
+				"exp": 0,
+				"premium": 7,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 5.99, 4.99, 2.99 ] },
+				"discount": 75.04,
+				"requiredId": 21,
+				"duration": 1,
+				"cooldown": 3,
+				"weight": 100,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 23,
+				"title": { "ru": "Элитный пакет", "en": "Elite Pack" },
+				"count": 1,
+				"gold": 18000,
+				"diamonds": 2000,
+				"exp": 0,
+				"premium": 30,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 5.99, 4.99, 2.99 ] },
+				"discount": 75.04,
+				"requiredId": 22,
+				"duration": 1,
+				"cooldown": 3,
+				"weight": 100,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 24,
+				"title": { "ru": "Набор Победителя", "en": "Winner's Set" },
+				"count": 1,
+				"gold": 6000,
+				"diamonds": 0,
+				"exp": 25000,
+				"premium": 30,
+				"ordinary": 4,
+				"rare": 3,
+				"epic": 3,
+				"currency": { "prices": [ 9.99, 7.99, 4.99 ] },
+				"discount": 80.02,
+				"requiredId": 0,
+				"duration": 1,
+				"cooldown": 3,
+				"weight": 100,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 25,
+				"title": {
+					"ru": "Пещерная распродажа",
+					"en": "Cave Sale"
+				},
+				"count": 1,
+				"gold": 6000,
+				"diamonds": 2000,
+				"exp": 20000,
+				"premium": 0,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 9.99, 7.99, 4.99 ] },
+				"discount": 77.8,
+				"requiredId": 24,
+				"duration": 1,
+				"cooldown": 5,
+				"weight": 100,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 26,
+				"title": {
+					"ru": "Рубиновая распродажа",
+					"en": "Ruby Sale"
+				},
+				"count": 1,
+				"gold": 0,
+				"diamonds": 8000,
+				"exp": 20000,
+				"premium": 0,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 9.99, 7.99, 4.99 ] },
+				"discount": 77.8,
+				"requiredId": 24,
+				"duration": 1,
+				"cooldown": 5,
+				"weight": 100,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 27,
+				"title": { "ru": "Неделя премиума", "en": "Premium Week" },
+				"count": 10,
+				"gold": 3200,
+				"diamonds": 400,
+				"exp": 0,
+				"premium": 7,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 1.99, 1.99, 0.99 ] },
+				"discount": 60.2,
+				"requiredId": 0,
+				"duration": 1,
+				"cooldown": 7,
+				"weight": 10,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 28,
+				"title": { "ru": "Месяц премиума", "en": "Premium Month" },
+				"count": 10,
+				"gold": 5000,
+				"diamonds": 0,
+				"exp": 4000,
+				"premium": 30,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 3.99, 3.99, 1.99 ] },
+				"discount": 55.67,
+				"requiredId": 0,
+				"duration": 1,
+				"cooldown": 7,
+				"weight": 10,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 29,
+				"title": { "ru": "Рубиновый клад", "en": "Ruby Treasure" },
+				"count": 10,
+				"gold": 0,
+				"diamonds": 2500,
+				"exp": 2000,
+				"premium": 0,
+				"ordinary": 0,
+				"rare": 1,
+				"epic": 1,
+				"currency": { "prices": [ 5.99, 4.99, 2.99 ] },
+				"discount": 60.07,
+				"requiredId": 0,
+				"duration": 1,
+				"cooldown": 7,
+				"weight": 10,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 30,
+				"title": { "ru": "Золотой клад", "en": "Gold Treasure" },
+				"count": 10,
+				"gold": 25000,
+				"diamonds": 0,
+				"exp": 2500,
+				"premium": 0,
+				"ordinary": 1,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 5.99, 4.99, 2.99 ] },
+				"discount": 57.21,
+				"requiredId": 0,
+				"duration": 1,
+				"cooldown": 7,
+				"weight": 10,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 31,
+				"title": {
+					"ru": "Рубиновый клондайк",
+					"en": "Ruby Klondike"
+				},
+				"count": 10,
+				"gold": 4500,
+				"diamonds": 3000,
+				"exp": 4000,
+				"premium": 0,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 7.99, 5.99, 3.99 ] },
+				"discount": 55.61,
+				"requiredId": 0,
+				"duration": 1,
+				"cooldown": 7,
+				"weight": 10,
+				"promo": false
+			},
+			{
+				"enabled": true,
+				"id": 32,
+				"title": { "ru": "Эльдорадо", "en": "Eldorado" },
+				"count": 10,
+				"gold": 30000,
+				"diamonds": 1100,
+				"exp": 5000,
+				"premium": 0,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 9.99, 7.99, 4.99 ] },
+				"discount": 54.59,
+				"requiredId": 0,
+				"duration": 1,
+				"cooldown": 7,
+				"weight": 10,
+				"promo": false
+			},
+			{
+				"enabled": false,
+				"id": 100,
+				"title": {
+					"ru": "Сезонное предложение",
+					"en": "Seasonal offer"
+				},
+				"count": 100,
+				"gold": 0,
+				"diamonds": 1250,
+				"exp": 0,
+				"premium": 30,
+				"ordinary": 0,
+				"rare": 0,
+				"epic": 0,
+				"currency": { "prices": [ 4.99, 3.99, 2.99 ] },
+				"discount": 70.65,
+				"requiredId": 0,
+				"duration": 7,
+				"cooldown": 1,
+				"weight": 10000,
+				"promo": true,
+				"promoSkins": [
+					{ "skinId": 143, "eventive": "christmas" },
+					{ "skinId": 110, "eventive": "christmas" },
+					{ "skinId": 109, "eventive": "halloween" },
+					{ "skinId": 153, "eventive": "halloween" }
+				]
+			}
+		],
+		"offerLevel": 4,
+		"offerBuyCooldown": 10,
+		"offerExpireCooldown": 20,
+		"notifyVipLevel": 5,
+		"diamondTitle": { "ru": "Рубины {}", "en": "Rubies {}" },
+		"subscriptionTitleEn": "VIP account {}",
+		"premiumPassTitle": { "ru": "Premium Pass", "en": "Premium Pass" },
+		"regionsCountries": [
+			[
+				"Australia",
+				"Austria",
+				"Belgium",
+				"Canada",
+				"Denmark",
+				"Finland",
+				"France",
+				"Germany",
+				"Ireland",
+				"Italy",
+				"Luxembourg",
+				"Netherlands",
+				"New Zealand",
+				"Norway",
+				"Spain",
+				"Sweden",
+				"Switzerland",
+				"United Kingdom",
+				"United States"
+			],
+			[
+				"Andorra",
+				"Argentina",
+				"Bahamas",
+				"Belarus",
+				"Bolivia",
+				"Bosnia and Herzegovina",
+				"Brazil",
+				"Brunei",
+				"Bulgaria",
+				"Chile",
+				"China",
+				"Colombia",
+				"Costa Rica",
+				"Croatia",
+				"Cyprus",
+				"Czechia",
+				"Dominican Republic",
+				"Ecuador",
+				"Egypt",
+				"Estonia",
+				"Fiji",
+				"Greece",
+				"Guyana",
+				"Hong Kong",
+				"Hungary",
+				"Iceland",
+				"Indonesia",
+				"Israel",
+				"Japan",
+				"Kazakhstan",
+				"Latvia",
+				"Macao",
+				"Malaysia",
+				"Malta",
+				"Mexico",
+				"Montenegro",
+				"Morocco",
+				"Nepal",
+				"Oman",
+				"Panama",
+				"Paraguay",
+				"Peru",
+				"Philippines",
+				"Poland",
+				"Portugal",
+				"Puerto Rico",
+				"Qatar",
+				"Republic of Korea",
+				"Republic of Lithuania",
+				"Romania",
+				"Russia",
+				"Saudi Arabia",
+				"Serbia",
+				"Singapore",
+				"Slovakia",
+				"Slovenia",
+				"South Africa",
+				"Taiwan",
+				"Thailand",
+				"Turkey",
+				"Ukraine",
+				"United Arab Emirates",
+				"Uruguay",
+				"Vanuatu"
+			],
+			[ ]
+		],
+		"oldPrices": [
+			{ "first": "c1_0", "second": { "price": 3.19, "votes": 0 } },
+			{ "first": "c1_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "c1_1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "c1_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "c1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "c1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "c2_0", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "c2_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "c2_1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "c2_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "c2_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "c2_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0", "second": { "price": 1.0, "votes": 10 } },
+			{ "first": "d0_0", "second": { "price": 1.6, "votes": 0 } },
+			{ "first": "d0_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0_1", "second": { "price": 2.0, "votes": 0 } },
+			{ "first": "d0_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d0_2", "second": { "price": 2.0, "votes": 0 } },
+			{ "first": "d0_3", "second": { "price": 2.0, "votes": 0 } },
+			{ "first": "d0_t0_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "d0_t1_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "d0_t2_v1", "second": { "price": 0.99, "votes": 0 } },
+			{ "first": "d1", "second": { "price": 5.0, "votes": 25 } },
+			{ "first": "d1_0", "second": { "price": 4.0, "votes": 0 } },
+			{ "first": "d1_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d1_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d1_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d1_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d1_1", "second": { "price": 5.0, "votes": 0 } },
+			{ "first": "d1_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d1_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d1_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d1_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d1_2", "second": { "price": 5.0, "votes": 0 } },
+			{ "first": "d1_3", "second": { "price": 5.0, "votes": 0 } },
+			{ "first": "d1_t0_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "d1_t1_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "d1_t2_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "d2", "second": { "price": 10.0, "votes": 50 } },
+			{ "first": "d2_0", "second": { "price": 8.0, "votes": 0 } },
+			{ "first": "d2_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d2_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d2_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d2_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d2_1", "second": { "price": 10.0, "votes": 0 } },
+			{ "first": "d2_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d2_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d2_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d2_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d2_2", "second": { "price": 10.0, "votes": 0 } },
+			{ "first": "d2_3", "second": { "price": 10.0, "votes": 0 } },
+			{ "first": "d2_t0_v1", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "d2_t1_v1", "second": { "price": 5.99, "votes": 0 } },
+			{ "first": "d2_t2_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "d3", "second": { "price": 20.0, "votes": 100 } },
+			{ "first": "d3_0", "second": { "price": 16.0, "votes": 0 } },
+			{ "first": "d3_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d3_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d3_1", "second": { "price": 20.0, "votes": 0 } },
+			{ "first": "d3_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d3_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d3_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d3_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d3_2", "second": { "price": 20.0, "votes": 0 } },
+			{ "first": "d3_3", "second": { "price": 20.0, "votes": 0 } },
+			{ "first": "d3_t0_v1", "second": { "price": 19.99, "votes": 0 } },
+			{ "first": "d3_t1_v1", "second": { "price": 15.99, "votes": 0 } },
+			{ "first": "d3_t2_v1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "d4", "second": { "price": 50.0, "votes": 250 } },
+			{ "first": "d4_0", "second": { "price": 40.0, "votes": 0 } },
+			{ "first": "d4_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d4_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d4_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d4_1", "second": { "price": 50.0, "votes": 0 } },
+			{ "first": "d4_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d4_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d4_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d4_2", "second": { "price": 50.0, "votes": 0 } },
+			{ "first": "d4_3", "second": { "price": 50.0, "votes": 0 } },
+			{ "first": "d4_t0_v1", "second": { "price": 49.99, "votes": 0 } },
+			{ "first": "d4_t1_v1", "second": { "price": 39.99, "votes": 0 } },
+			{ "first": "d4_t2_v1", "second": { "price": 24.99, "votes": 0 } },
+			{ "first": "d5", "second": { "price": 100.0, "votes": 500 } },
+			{ "first": "d5_0", "second": { "price": 80.0, "votes": 0 } },
+			{ "first": "d5_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d5_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d5_1", "second": { "price": 100.0, "votes": 0 } },
+			{ "first": "d5_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d5_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d5_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "d5_2", "second": { "price": 100.0, "votes": 0 } },
+			{ "first": "d5_3", "second": { "price": 100.0, "votes": 0 } },
+			{ "first": "d5_t0_v1", "second": { "price": 99.99, "votes": 0 } },
+			{ "first": "d5_t1_v1", "second": { "price": 79.99, "votes": 0 } },
+			{ "first": "d5_t2_v1", "second": { "price": 49.99, "votes": 0 } },
+			{ "first": "o1", "second": { "price": 1.0, "votes": 42 } },
+			{ "first": "o10", "second": { "price": 1.0, "votes": 21 } },
+			{ "first": "o100_t0_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o100_t1_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o100_t2_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o11", "second": { "price": 4.0, "votes": 66 } },
+			{ "first": "o12", "second": { "price": 9.99, "votes": 284 } },
+			{ "first": "o2", "second": { "price": 2.0, "votes": 60 } },
+			{ "first": "o20", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_0", "second": { "price": 1.59, "votes": 0 } },
+			{ "first": "o20_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o20_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o20_2", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o20_3", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o20_t0_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o20_t1_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o20_t2_v1", "second": { "price": 0.99, "votes": 0 } },
+			{ "first": "o21", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_0", "second": { "price": 2.39, "votes": 0 } },
+			{ "first": "o21_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o21_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o21_2", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o21_3", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o21_t0_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o21_t1_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o21_t2_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o22", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o22_0", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o22_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o22_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o22_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o22_1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o22_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o22_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o22_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o22_2", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o22_3", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o22_t0_v1", "second": { "price": 5.99, "votes": 0 } },
+			{ "first": "o22_t1_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o22_t2_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o23_0", "second": { "price": 5.59, "votes": 0 } },
+			{ "first": "o23_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o23_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o23_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o23_1", "second": { "price": 6.99, "votes": 0 } },
+			{ "first": "o23_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o23_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o23_2", "second": { "price": 6.99, "votes": 0 } },
+			{ "first": "o23_3", "second": { "price": 6.99, "votes": 0 } },
+			{ "first": "o23_t0_v1", "second": { "price": 5.99, "votes": 0 } },
+			{ "first": "o23_t1_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o23_t2_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o24", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_0", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "o24_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o24_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o24_2", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o24_3", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o24_t0_v1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o24_t1_v1", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "o24_t2_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o25", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_0", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "o25_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o25_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o25_2", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o25_3", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o25_t0_v1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o25_t1_v1", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "o25_t2_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o26", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o26_0", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "o26_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o26_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o26_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o26_1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o26_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o26_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o26_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o26_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o26_2", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o26_3", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o26_t0_v1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o26_t1_v1", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "o26_t2_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o27", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o27_0", "second": { "price": 1.59, "votes": 0 } },
+			{ "first": "o27_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o27_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o27_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o27_1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o27_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o27_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o27_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o27_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o27_2", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o27_3", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o27_t0_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o27_t1_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o27_t2_v1", "second": { "price": 0.99, "votes": 0 } },
+			{ "first": "o28", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_0", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o28_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o28_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o28_2", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o28_3", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o28_t0_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o28_t1_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o28_t2_v1", "second": { "price": 1.99, "votes": 0 } },
+			{ "first": "o29", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o29_0", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o29_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o29_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o29_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o29_1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o29_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o29_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o29_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o29_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o29_2", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o29_3", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o29_t0_v1", "second": { "price": 5.99, "votes": 0 } },
+			{ "first": "o29_t1_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o29_t2_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o3", "second": { "price": 3.0, "votes": 65 } },
+			{ "first": "o30", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o30_0", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o30_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o30_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o30_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o30_1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o30_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o30_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o30_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o30_2", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o30_3", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o30_t0_v1", "second": { "price": 5.99, "votes": 0 } },
+			{ "first": "o30_t1_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o30_t2_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o31", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_0", "second": { "price": 7.19, "votes": 0 } },
+			{ "first": "o31_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_1", "second": { "price": 8.99, "votes": 0 } },
+			{ "first": "o31_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o31_2", "second": { "price": 8.99, "votes": 0 } },
+			{ "first": "o31_3", "second": { "price": 8.99, "votes": 0 } },
+			{ "first": "o31_t0_v1", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "o31_t1_v1", "second": { "price": 5.99, "votes": 0 } },
+			{ "first": "o31_t2_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o32", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_0", "second": { "price": 7.19, "votes": 0 } },
+			{ "first": "o32_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_1", "second": { "price": 8.99, "votes": 0 } },
+			{ "first": "o32_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "o32_2", "second": { "price": 8.99, "votes": 0 } },
+			{ "first": "o32_3", "second": { "price": 8.99, "votes": 0 } },
+			{ "first": "o32_t0_v1", "second": { "price": 9.99, "votes": 0 } },
+			{ "first": "o32_t1_v1", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "o32_t2_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o33_t0_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "o33_t1_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "o33_t2_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "o4", "second": { "price": 7.0, "votes": 146 } },
+			{ "first": "o5", "second": { "price": 1.0, "votes": 15 } },
+			{ "first": "o6", "second": { "price": 1.0, "votes": 18 } },
+			{ "first": "o7", "second": { "price": 4.0, "votes": 66 } },
+			{ "first": "o8", "second": { "price": 4.0, "votes": 66 } },
+			{ "first": "o9", "second": { "price": 8.0, "votes": 165 } },
+			{ "first": "p0", "second": { "price": 2.0, "votes": 0 } },
+			{ "first": "p0_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p0_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p0_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p0_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p0_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p0_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p0_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p0_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p1", "second": { "price": 6.0, "votes": 0 } },
+			{ "first": "p1_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p1_0_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p1_0_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p1_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p1_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p1_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p1_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p1_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p2", "second": { "price": 31.0, "votes": 0 } },
+			{ "first": "p2_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p2_0_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p2_1_1", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p2_1_2", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "p2_1_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "r0_0", "second": { "price": 6.0, "votes": 0 } },
+			{ "first": "r0_1", "second": { "price": 6.0, "votes": 0 } },
+			{ "first": "r0_2", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "r0_3", "second": { "price": 7.99, "votes": 0 } },
+			{ "first": "r0_t0_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "r0_t1_v1", "second": { "price": 3.99, "votes": 0 } },
+			{ "first": "r0_t2_v1", "second": { "price": 1.49, "votes": 0 } },
+			{ "first": "r1_0", "second": { "price": 15.0, "votes": 0 } },
+			{ "first": "r1_1", "second": { "price": 15.0, "votes": 0 } },
+			{ "first": "r1_2", "second": { "price": 19.49, "votes": 0 } },
+			{ "first": "r1_3", "second": { "price": 19.49, "votes": 0 } },
+			{ "first": "r1_t0_v1", "second": { "price": 19.99, "votes": 0 } },
+			{ "first": "r1_t1_v1", "second": { "price": 15.99, "votes": 0 } },
+			{ "first": "r1_t2_v1", "second": { "price": 5.99, "votes": 0 } },
+			{ "first": "r2_0", "second": { "price": 39.0, "votes": 0 } },
+			{ "first": "r2_1", "second": { "price": 39.0, "votes": 0 } },
+			{ "first": "r2_2", "second": { "price": 38.99, "votes": 0 } },
+			{ "first": "r2_3", "second": { "price": 39.0, "votes": 0 } },
+			{ "first": "r3_3", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s0_t0_v1", "second": { "price": 6.99, "votes": 0 } },
+			{ "first": "s0_t1_v1", "second": { "price": 4.99, "votes": 0 } },
+			{ "first": "s0_t2_v1", "second": { "price": 2.99, "votes": 0 } },
+			{ "first": "s14_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s15_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s16_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s20_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s25_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s26_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s27_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s27_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s28_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s28_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s29_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s31_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s33_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s33_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s35_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s36_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s36_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s37_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s38_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s38_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s40_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s41_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s41_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s42_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s42_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s43_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s43_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s44_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s45_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s45_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s46_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s46_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s47_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s48_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s48_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s49_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s49_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s50_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s50_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s51_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s51_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s52_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s52_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s53_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s54_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s54_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s55_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s55_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s56_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s56_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s57_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s57_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s58_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s58_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s59_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s59_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s5_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s60_0_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s60_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s7_1_0", "second": { "price": 0.0, "votes": 0 } },
+			{ "first": "s9_0_0", "second": { "price": 0.0, "votes": 0 } }
+		],
+		"startGold": 200,
+		"startDiamonds": 50,
+		"subscriptionTempTime": 43200
+	},
+	"ranks": [
+		{ "name": "prince", "count": 1000, "score": 0, "scoreOffline": 25000000 },
+		{ "name": "duke", "count": 5000, "score": 0, "scoreOffline": 7500000 },
+		{ "name": "marquis", "count": 15000, "score": 0, "scoreOffline": 2500000 },
+		{ "name": "viscount", "count": 30000, "score": 0, "scoreOffline": 1000000 },
+		{ "name": "baron", "count": 50000, "score": 0, "scoreOffline": 500000 },
+		{ "name": "noble", "count": 80000, "score": 0, "scoreOffline": 200000 },
+		{
+			"name": "recruit",
+			"count": 300000,
+			"score": 100000,
+			"scoreOffline": 100000
+		},
+		{
+			"name": "stalker",
+			"count": 400000,
+			"score": 30000,
+			"scoreOffline": 30000
+		},
+		{
+			"name": "seeker",
+			"count": 500000,
+			"score": 10000,
+			"scoreOffline": 10000
+		},
+		{ "name": "newbie", "count": 2000000000, "score": 0, "scoreOffline": 0 }
+	],
+	"skins": {
+		"skinTypes": [
+			{ "type": 0, "price": 150, "parts": 500, "openAtOnce": 3 },
+			{ "type": 1, "price": 200, "parts": 250, "openAtOnce": 2 },
+			{ "type": 2, "price": 400, "parts": 100, "openAtOnce": 1 },
+			{ "type": 3, "price": 9999, "parts": 100, "openAtOnce": 0 },
+			{ "type": 4, "price": 1000, "parts": 0, "openAtOnce": 0 },
+			{ "type": 5, "price": 1000, "parts": 0, "openAtOnce": 0 }
+		],
+		"groupWeights": [ 100, 33, 11, 3 ],
+		"newSkinWeight": 25,
+		"randomSkinPrice": 99,
+		"skins": [
+			{
+				"id": 1,
+				"name": "skin-reptile-red",
+				"type": 0,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 2,
+				"name": "skin-reptile-green",
+				"type": 0,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 115,
+				"hidden": false
+			},
+			{
+				"id": 3,
+				"name": "skin-reptile-blue",
+				"type": 0,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 225,
+				"hidden": false
+			},
+			{
+				"id": 4,
+				"name": "skin-ram",
+				"type": 0,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 33,
+				"hidden": false
+			},
+			{
+				"id": 5,
+				"name": "skin-reptile-sand",
+				"type": 0,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 38,
+				"hidden": false
+			},
+			{
+				"id": 6,
+				"name": "skin-army-green",
+				"type": 0,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 93,
+				"hidden": false
+			},
+			{
+				"id": 7,
+				"name": "skin-ninja",
+				"type": 1,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 8,
+				"name": "skin-cthulhu-green",
+				"type": 1,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 148,
+				"hidden": false
+			},
+			{
+				"id": 9,
+				"name": "skin-eel",
+				"type": 1,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 196,
+				"hidden": false
+			},
+			{
+				"id": 10,
+				"name": "skin-mummy",
+				"type": 1,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 48,
+				"hidden": false
+			},
+			{
+				"id": 11,
+				"name": "skin-sea-worm",
+				"type": 2,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 220,
+				"hidden": false
+			},
+			{
+				"id": 12,
+				"name": "skin-frank",
+				"type": 2,
+				"group": 1,
+				"premium": false,
+				"foodSkin": 131,
+				"hidden": false
+			},
+			{
+				"id": 13,
+				"name": "skin-moose",
+				"type": 0,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 30,
+				"hidden": false
+			},
+			{
+				"id": 14,
+				"name": "skin-prick",
+				"type": 0,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 15,
+				"name": "skin-cute-pig",
+				"type": 0,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 340,
+				"hidden": false
+			},
+			{
+				"id": 16,
+				"name": "skin-skel-1",
+				"type": 0,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 35,
+				"hidden": false
+			},
+			{
+				"id": 17,
+				"name": "skin-boar",
+				"type": 0,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 20,
+				"hidden": false
+			},
+			{
+				"id": 18,
+				"name": "skin-army-blue",
+				"type": 0,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 210,
+				"hidden": false
+			},
+			{
+				"id": 19,
+				"name": "skin-bird",
+				"type": 1,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 25,
+				"hidden": false
+			},
+			{
+				"id": 20,
+				"name": "skin-cthulhu-blue",
+				"type": 1,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 215,
+				"hidden": false
+			},
+			{
+				"id": 21,
+				"name": "skin-dracula",
+				"type": 1,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 265,
+				"hidden": false
+			},
+			{
+				"id": 22,
+				"name": "skin-skel-2",
+				"type": 1,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 40,
+				"hidden": false
+			},
+			{
+				"id": 23,
+				"name": "skin-burger",
+				"type": 2,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 40,
+				"hidden": false
+			},
+			{
+				"id": 24,
+				"name": "skin-log",
+				"type": 2,
+				"group": 2,
+				"premium": false,
+				"foodSkin": 340,
+				"hidden": false
+			},
+			{
+				"id": 25,
+				"name": "skin-leaflet",
+				"type": 0,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 50,
+				"hidden": false
+			},
+			{
+				"id": 26,
+				"name": "skin-pumpkin",
+				"type": 0,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 40,
+				"hidden": false
+			},
+			{
+				"id": 27,
+				"name": "skin-clubs",
+				"type": 0,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 300,
+				"hidden": false
+			},
+			{
+				"id": 28,
+				"name": "skin-cute-cat",
+				"type": 0,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 60,
+				"hidden": false
+			},
+			{
+				"id": 29,
+				"name": "skin-cute-panda",
+				"type": 0,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 60,
+				"hidden": false
+			},
+			{
+				"id": 30,
+				"name": "skin-army-brown",
+				"type": 0,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 40,
+				"hidden": false
+			},
+			{
+				"id": 31,
+				"name": "skin-pirate",
+				"type": 1,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 96,
+				"hidden": false
+			},
+			{
+				"id": 32,
+				"name": "skin-fly",
+				"type": 1,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 115,
+				"hidden": false
+			},
+			{
+				"id": 33,
+				"name": "skin-hearts",
+				"type": 1,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 34,
+				"name": "skin-zombie",
+				"type": 1,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 115,
+				"hidden": false
+			},
+			{
+				"id": 35,
+				"name": "skin-metal",
+				"type": 2,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 36,
+				"name": "skin-train",
+				"type": 2,
+				"group": 3,
+				"premium": false,
+				"foodSkin": 185,
+				"hidden": false
+			},
+			{
+				"id": 37,
+				"name": "skin-cactus",
+				"type": 0,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 130,
+				"hidden": false
+			},
+			{
+				"id": 38,
+				"name": "skin-scolopendra",
+				"type": 0,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 35,
+				"hidden": false
+			},
+			{
+				"id": 39,
+				"name": "skin-cute-giraffe",
+				"type": 0,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 40,
+				"name": "skin-samurai",
+				"type": 0,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 20,
+				"hidden": false
+			},
+			{
+				"id": 41,
+				"name": "skin-cute-whale",
+				"type": 0,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 175,
+				"hidden": false
+			},
+			{
+				"id": 42,
+				"name": "skin-swat",
+				"type": 0,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 237,
+				"hidden": false
+			},
+			{
+				"id": 43,
+				"name": "skin-alien",
+				"type": 1,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 230,
+				"hidden": false
+			},
+			{
+				"id": 44,
+				"name": "skin-cthulhu-red",
+				"type": 1,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 45,
+				"name": "skin-dragon",
+				"type": 1,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 155,
+				"hidden": false
+			},
+			{
+				"id": 46,
+				"name": "skin-transformer",
+				"type": 1,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 50,
+				"hidden": false
+			},
+			{
+				"id": 47,
+				"name": "skin-cosmonaut",
+				"type": 2,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 35,
+				"hidden": false
+			},
+			{
+				"id": 48,
+				"name": "skin-saw",
+				"type": 2,
+				"group": 4,
+				"premium": false,
+				"foodSkin": 185,
+				"hidden": false
+			},
+			{
+				"id": 49,
+				"name": "skin-pac",
+				"type": 0,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 310,
+				"hidden": false
+			},
+			{
+				"id": 50,
+				"name": "skin-spider",
+				"type": 0,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 280,
+				"hidden": false
+			},
+			{
+				"id": 51,
+				"name": "skin-cute-bug",
+				"type": 0,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 300,
+				"hidden": false
+			},
+			{
+				"id": 52,
+				"name": "skin-darth-vader",
+				"type": 0,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 53,
+				"name": "skin-rock-n-roll",
+				"type": 0,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 256,
+				"hidden": false
+			},
+			{
+				"id": 54,
+				"name": "skin-spy",
+				"type": 0,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 147,
+				"hidden": false
+			},
+			{
+				"id": 64,
+				"name": "skin-tin",
+				"type": 0,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 55,
+				"name": "skin-frie",
+				"type": 1,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 50,
+				"hidden": false
+			},
+			{
+				"id": 56,
+				"name": "skin-mushroom",
+				"type": 1,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 57,
+				"name": "skin-knight",
+				"type": 1,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 178,
+				"hidden": false
+			},
+			{
+				"id": 58,
+				"name": "skin-lego",
+				"type": 1,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 60,
+				"hidden": false
+			},
+			{
+				"id": 63,
+				"name": "skin-tomato",
+				"type": 1,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 59,
+				"name": "skin-matrix",
+				"type": 2,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 210,
+				"hidden": false
+			},
+			{
+				"id": 60,
+				"name": "skin-poop",
+				"type": 2,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 30,
+				"hidden": false
+			},
+			{
+				"id": 61,
+				"name": "skin-jason",
+				"type": 2,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 5,
+				"hidden": false
+			},
+			{
+				"id": 62,
+				"name": "skin-night-king",
+				"type": 2,
+				"group": 5,
+				"premium": false,
+				"foodSkin": 180,
+				"hidden": false
+			},
+			{
+				"id": 70,
+				"name": "skin-tanuki",
+				"type": 0,
+				"group": 6,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 69,
+				"name": "skin-firefighter",
+				"type": 4,
+				"group": 6,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 73,
+				"name": "skin-fox",
+				"type": 0,
+				"group": 6,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 67,
+				"name": "skin-dino",
+				"type": 4,
+				"group": 6,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 74,
+				"name": "skin-indian",
+				"type": 4,
+				"group": 6,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": true
+			},
+			{
+				"id": 65,
+				"name": "skin-bomb",
+				"type": 4,
+				"group": 6,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 75,
+				"name": "skin-cowboy",
+				"type": 4,
+				"group": 6,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 68,
+				"name": "skin-doctor",
+				"type": 4,
+				"group": 6,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 66,
+				"name": "skin-cloud",
+				"type": 0,
+				"group": 7,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 71,
+				"name": "skin-toxic",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 72,
+				"name": "skin-terminator",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 77,
+				"name": "skin-chicken",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 79,
+				"name": "skin-flower",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 80,
+				"name": "skin-goblin",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 85,
+				"name": "skin-runestone",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 87,
+				"name": "skin-teddy_bear",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 90,
+				"name": "skin-death",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 86,
+				"name": "skin-t_rex",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": true
+			},
+			{
+				"id": 89,
+				"name": "skin-bucked",
+				"type": 1,
+				"group": 7,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 91,
+				"name": "skin-formula1",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 92,
+				"name": "skin-cat",
+				"type": 0,
+				"group": 7,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 93,
+				"name": "skin-cavalier",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 94,
+				"name": "skin-cup",
+				"type": 0,
+				"group": 7,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 96,
+				"name": "skin-lavar",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 83,
+				"name": "skin-predator",
+				"type": 4,
+				"group": 7,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 78,
+				"name": "skin-chief",
+				"type": 4,
+				"group": 8,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 81,
+				"name": "skin-idol",
+				"type": 4,
+				"group": 8,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 82,
+				"name": "skin-penguin",
+				"type": 0,
+				"group": 8,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 84,
+				"name": "skin-rocket",
+				"type": 4,
+				"group": 8,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 88,
+				"name": "skin-zubastic",
+				"type": 4,
+				"group": 8,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 76,
+				"name": "skin-cheetah",
+				"type": 4,
+				"group": 8,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 95,
+				"name": "skin-evil_bear",
+				"type": 4,
+				"group": 8,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 97,
+				"name": "skin-drill",
+				"type": 4,
+				"group": 8,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 98,
+				"name": "skin-dova_bear",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 99,
+				"name": "skin-mecha",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 111,
+				"name": "skin-dog",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 112,
+				"name": "skin-pharaoh",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 113,
+				"name": "skin-duck",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 114,
+				"name": "skin-worm",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 115,
+				"name": "skin-shark",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 116,
+				"name": "skin-broccoli",
+				"type": 0,
+				"group": 9,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 117,
+				"name": "skin-eastern_indigo",
+				"type": 2,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 118,
+				"name": "skin-mangrove",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 119,
+				"name": "skin-california_garter",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 120,
+				"name": "skin-african_shrub",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 121,
+				"name": "skin-luminosity",
+				"type": 2,
+				"group": 9,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 122,
+				"name": "skin-rocky",
+				"type": 1,
+				"group": 9,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 123,
+				"name": "skin-soda",
+				"type": 0,
+				"group": 9,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 124,
+				"name": "skin-rock-zombie",
+				"type": 1,
+				"group": 9,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 125,
+				"name": "skin-frog",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 126,
+				"name": "skin-drumm",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 127,
+				"name": "skin-old_robot",
+				"type": 4,
+				"group": 9,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 129,
+				"name": "skin-cube_pig",
+				"type": 2,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 128,
+				"name": "skin-cube_criper",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 130,
+				"name": "skin-cube_skeleton",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 131,
+				"name": "skin-cube_steve",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 132,
+				"name": "skin-mope_mouse",
+				"type": 1,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 133,
+				"name": "skin-diep_cannon",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 134,
+				"name": "skin-ev_oni",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 135,
+				"name": "skin-ev_anubis",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 136,
+				"name": "skin-mistic_cat",
+				"type": 1,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 137,
+				"name": "skin-demon",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 138,
+				"name": "skin-bubble",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 139,
+				"name": "skin-mecha_drone",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 141,
+				"name": "skin-leviathan",
+				"type": 1,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 140,
+				"name": "skin-diver",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 142,
+				"name": "skin-triton",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 144,
+				"name": "skin-truck",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 145,
+				"name": "skin-coin",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 146,
+				"name": "skin-ice_dragon",
+				"type": 2,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 147,
+				"name": "skin-doomguy",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 148,
+				"name": "skin-dead_biker",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 149,
+				"name": "skin-police_moto",
+				"type": 2,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 150,
+				"name": "skin-turnip",
+				"type": 2,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 151,
+				"name": "skin-happy_bus",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 152,
+				"name": "skin-future_tank",
+				"type": 4,
+				"group": 10,
+				"premium": true,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 153,
+				"name": "skin-hell",
+				"type": 5,
+				"group": 20,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 143,
+				"name": "skin-cristmas_deer",
+				"type": 5,
+				"group": 10,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 100,
+				"name": "skin-snowman",
+				"type": 5,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 35,
+				"hidden": false
+			},
+			{
+				"id": 110,
+				"name": "skin-christmas",
+				"type": 5,
+				"group": 20,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 109,
+				"name": "skin-halloween_cat",
+				"type": 5,
+				"group": 20,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 101,
+				"name": "skin-police",
+				"type": 3,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 102,
+				"name": "skin-tank",
+				"type": 3,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 103,
+				"hidden": false
+			},
+			{
+				"id": 103,
+				"name": "skin-circular-saw",
+				"type": 3,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 42,
+				"hidden": false
+			},
+			{
+				"id": 104,
+				"name": "skin-lava",
+				"type": 3,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			},
+			{
+				"id": 105,
+				"name": "skin-engine",
+				"type": 3,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 175,
+				"hidden": false
+			},
+			{
+				"id": 106,
+				"name": "skin-infector",
+				"type": 3,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 275,
+				"hidden": false
+			},
+			{
+				"id": 107,
+				"name": "skin-acid",
+				"type": 3,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 127,
+				"hidden": false
+			},
+			{
+				"id": 108,
+				"name": "skin-helicopter",
+				"type": 3,
+				"group": 100,
+				"premium": false,
+				"foodSkin": 0,
+				"hidden": false
+			}
+		]
+	},
+	"flags": [
+		{
+			"enabled": true,
+			"id": 1,
+			"group": 0,
+			"premium": false,
+			"name": "regalia_rank"
+		},
+		{
+			"enabled": true,
+			"id": 2,
+			"group": 1,
+			"premium": false,
+			"name": "regalia_kitten"
+		},
+		{
+			"enabled": true,
+			"id": 9,
+			"group": 1,
+			"premium": false,
+			"name": "regalia_rabbit"
+		},
+		{
+			"enabled": true,
+			"id": 4,
+			"group": 1,
+			"premium": false,
+			"name": "regalia_frog"
+		},
+		{
+			"enabled": true,
+			"id": 3,
+			"group": 1,
+			"premium": false,
+			"name": "regalia_icecream"
+		},
+		{
+			"enabled": true,
+			"id": 5,
+			"group": 1,
+			"premium": false,
+			"name": "regalia_chicken"
+		},
+		{
+			"enabled": true,
+			"id": 7,
+			"group": 1,
+			"premium": false,
+			"name": "regalia_snail"
+		},
+		{
+			"enabled": true,
+			"id": 6,
+			"group": 1,
+			"premium": false,
+			"name": "regalia_star"
+		},
+		{
+			"enabled": true,
+			"id": 8,
+			"group": 1,
+			"premium": false,
+			"name": "regalia_sunflower"
+		},
+		{
+			"enabled": true,
+			"id": 16,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_bitcoin"
+		},
+		{
+			"enabled": true,
+			"id": 10,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_police"
+		},
+		{
+			"enabled": true,
+			"id": 15,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_lgbt"
+		},
+		{
+			"enabled": true,
+			"id": 11,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_caution"
+		},
+		{
+			"enabled": true,
+			"id": 12,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_electrici"
+		},
+		{
+			"enabled": true,
+			"id": 14,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_radiation"
+		},
+		{
+			"enabled": true,
+			"id": 13,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_keepout"
+		},
+		{
+			"enabled": true,
+			"id": 17,
+			"group": 3,
+			"premium": false,
+			"name": "regalia_fantasy_night"
+		},
+		{
+			"enabled": true,
+			"id": 19,
+			"group": 3,
+			"premium": false,
+			"name": "regalia_fantasy_ie"
+		},
+		{
+			"enabled": true,
+			"id": 18,
+			"group": 3,
+			"premium": false,
+			"name": "regalia_fantasy_mummy"
+		},
+		{
+			"enabled": true,
+			"id": 20,
+			"group": 3,
+			"premium": false,
+			"name": "regalia_fantasy_tentacle"
+		},
+		{
+			"enabled": true,
+			"id": 21,
+			"group": 3,
+			"premium": false,
+			"name": "regalia_fantasy_elf"
+		},
+		{
+			"enabled": true,
+			"id": 22,
+			"group": 4,
+			"premium": false,
+			"name": "regalia_pirate_roger"
+		},
+		{
+			"enabled": true,
+			"id": 24,
+			"group": 4,
+			"premium": false,
+			"name": "regalia_pirate_steering_wheel"
+		},
+		{
+			"enabled": true,
+			"id": 26,
+			"group": 4,
+			"premium": false,
+			"name": "regalia_pirate_hook"
+		},
+		{
+			"enabled": true,
+			"id": 25,
+			"group": 4,
+			"premium": false,
+			"name": "regalia_pirate_bomb"
+		},
+		{
+			"enabled": true,
+			"id": 23,
+			"group": 4,
+			"premium": false,
+			"name": "regalia_pirate_anchor"
+		},
+		{
+			"enabled": true,
+			"id": 32,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_uk"
+		},
+		{
+			"enabled": true,
+			"id": 33,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_usa"
+		},
+		{
+			"enabled": true,
+			"id": 35,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_russia"
+		},
+		{
+			"enabled": true,
+			"id": 28,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_china"
+		},
+		{
+			"enabled": true,
+			"id": 37,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_brazilian"
+		},
+		{
+			"enabled": true,
+			"id": 27,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_germany"
+		},
+		{
+			"enabled": true,
+			"id": 36,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_polish"
+		},
+		{
+			"enabled": true,
+			"id": 39,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_ukraine"
+		},
+		{
+			"enabled": true,
+			"id": 31,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_spain"
+		},
+		{
+			"enabled": true,
+			"id": 30,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_italy"
+		},
+		{
+			"enabled": true,
+			"id": 34,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_turkey"
+		},
+		{
+			"enabled": true,
+			"id": 29,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_canada"
+		},
+		{
+			"enabled": true,
+			"id": 38,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_japan"
+		},
+		{
+			"enabled": false,
+			"id": 40,
+			"group": 6,
+			"premium": false,
+			"name": "regalia_scarf_deer",
+			"eventive": "christmas"
+		},
+		{
+			"enabled": false,
+			"id": 41,
+			"group": 6,
+			"premium": false,
+			"name": "regalia_scarf_snowman",
+			"eventive": "christmas"
+		},
+		{
+			"enabled": false,
+			"id": 42,
+			"group": 6,
+			"premium": false,
+			"name": "regalia_scarf_green_tree",
+			"eventive": "christmas"
+		},
+		{
+			"enabled": true,
+			"id": 43,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_australia"
+		},
+		{
+			"enabled": true,
+			"id": 44,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_austria"
+		},
+		{
+			"enabled": true,
+			"id": 45,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_belarus"
+		},
+		{
+			"enabled": true,
+			"id": 46,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_belgium"
+		},
+		{
+			"enabled": true,
+			"id": 47,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_cambodia"
+		},
+		{
+			"enabled": true,
+			"id": 48,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_czechia"
+		},
+		{
+			"enabled": true,
+			"id": 49,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_egypt"
+		},
+		{
+			"enabled": true,
+			"id": 50,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_finland"
+		},
+		{
+			"enabled": true,
+			"id": 51,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_france"
+		},
+		{
+			"enabled": true,
+			"id": 52,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_georgia"
+		},
+		{
+			"enabled": true,
+			"id": 53,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_greece"
+		},
+		{
+			"enabled": true,
+			"id": 54,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_hungary"
+		},
+		{
+			"enabled": true,
+			"id": 55,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_india"
+		},
+		{
+			"enabled": true,
+			"id": 56,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_indonesia"
+		},
+		{
+			"enabled": true,
+			"id": 57,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_iran"
+		},
+		{
+			"enabled": true,
+			"id": 58,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_kazakhstan"
+		},
+		{
+			"enabled": true,
+			"id": 59,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_laos"
+		},
+		{
+			"enabled": true,
+			"id": 60,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_lithuania"
+		},
+		{
+			"enabled": true,
+			"id": 61,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_malaysia"
+		},
+		{
+			"enabled": true,
+			"id": 62,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_netherlands"
+		},
+		{
+			"enabled": true,
+			"id": 63,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_new_zealand"
+		},
+		{
+			"enabled": true,
+			"id": 64,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_philippines"
+		},
+		{
+			"enabled": true,
+			"id": 65,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_romania"
+		},
+		{
+			"enabled": true,
+			"id": 66,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_singapore"
+		},
+		{
+			"enabled": true,
+			"id": 67,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_slovakia"
+		},
+		{
+			"enabled": true,
+			"id": 68,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_south_korea"
+		},
+		{
+			"enabled": true,
+			"id": 69,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_sweden"
+		},
+		{
+			"enabled": true,
+			"id": 70,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_taiwan"
+		},
+		{
+			"enabled": true,
+			"id": 71,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_thailand"
+		},
+		{
+			"enabled": true,
+			"id": 72,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_uae"
+		},
+		{
+			"enabled": true,
+			"id": 74,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_vietnam"
+		},
+		{
+			"enabled": true,
+			"id": 75,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_argentina"
+		},
+		{
+			"enabled": true,
+			"id": 76,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_bangladesh"
+		},
+		{
+			"enabled": true,
+			"id": 77,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_bolivia"
+		},
+		{
+			"enabled": true,
+			"id": 78,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_bulgaria"
+		},
+		{
+			"enabled": true,
+			"id": 79,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_chile"
+		},
+		{
+			"enabled": true,
+			"id": 80,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_colombia"
+		},
+		{
+			"enabled": true,
+			"id": 81,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_croatia"
+		},
+		{
+			"enabled": true,
+			"id": 82,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_denmark"
+		},
+		{
+			"enabled": true,
+			"id": 83,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_ecuador"
+		},
+		{
+			"enabled": true,
+			"id": 84,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_estonia"
+		},
+		{
+			"enabled": true,
+			"id": 85,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_hong_kong"
+		},
+		{
+			"enabled": true,
+			"id": 86,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_iraq"
+		},
+		{
+			"enabled": true,
+			"id": 87,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_ireland"
+		},
+		{
+			"enabled": true,
+			"id": 88,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_israel"
+		},
+		{
+			"enabled": true,
+			"id": 89,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_latvia"
+		},
+		{
+			"enabled": true,
+			"id": 90,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_mexico"
+		},
+		{
+			"enabled": true,
+			"id": 91,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_mongolia"
+		},
+		{
+			"enabled": true,
+			"id": 92,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_morocco"
+		},
+		{
+			"enabled": true,
+			"id": 93,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_myanmar"
+		},
+		{
+			"enabled": true,
+			"id": 94,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_nepal"
+		},
+		{
+			"enabled": true,
+			"id": 95,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_norway"
+		},
+		{
+			"enabled": true,
+			"id": 96,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_pakistan"
+		},
+		{
+			"enabled": true,
+			"id": 97,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_peru"
+		},
+		{
+			"enabled": true,
+			"id": 98,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_portugal"
+		},
+		{
+			"enabled": true,
+			"id": 99,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_saudi_arabia"
+		},
+		{
+			"enabled": true,
+			"id": 100,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_serbia"
+		},
+		{
+			"enabled": true,
+			"id": 101,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_south_africa"
+		},
+		{
+			"enabled": true,
+			"id": 102,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_switzerland"
+		},
+		{
+			"enabled": true,
+			"id": 103,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_uruguay"
+		},
+		{
+			"enabled": true,
+			"id": 104,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_uzbekistan"
+		},
+		{
+			"enabled": true,
+			"id": 105,
+			"group": 3,
+			"premium": true,
+			"name": "regalia_fantasy_skull"
+		},
+		{
+			"enabled": true,
+			"id": 108,
+			"group": 3,
+			"premium": true,
+			"name": "regalia_fantasy_evileyes"
+		},
+		{
+			"enabled": true,
+			"id": 106,
+			"group": 3,
+			"premium": true,
+			"name": "regalia_fantasy_knight"
+		},
+		{
+			"enabled": true,
+			"id": 107,
+			"group": 3,
+			"premium": true,
+			"name": "regalia_fantasy_phoenix"
+		},
+		{
+			"enabled": true,
+			"id": 141,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_armenia"
+		},
+		{
+			"enabled": true,
+			"id": 109,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_slovenia"
+		},
+		{
+			"enabled": true,
+			"id": 110,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_juja_hunter"
+		},
+		{
+			"enabled": true,
+			"id": 111,
+			"group": 2,
+			"premium": true,
+			"name": "regalia_slime_transition"
+		},
+		{
+			"enabled": true,
+			"id": 112,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_apple"
+		},
+		{
+			"enabled": true,
+			"id": 113,
+			"group": 2,
+			"premium": true,
+			"name": "regalia_twitch"
+		},
+		{
+			"enabled": true,
+			"id": 114,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_vip"
+		},
+		{
+			"enabled": true,
+			"id": 115,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_slime"
+		},
+		{
+			"enabled": true,
+			"id": 116,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_jujas_allow"
+		},
+		{
+			"enabled": true,
+			"id": 117,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_barbarian"
+		},
+		{
+			"enabled": false,
+			"id": 118,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_gloomy_cat"
+		},
+		{
+			"enabled": false,
+			"id": 119,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_laika"
+		},
+		{
+			"enabled": true,
+			"id": 120,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_akita_inu"
+		},
+		{
+			"enabled": false,
+			"id": 121,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_cute_cat"
+		},
+		{
+			"enabled": false,
+			"id": 122,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_greeneye_cat"
+		},
+		{
+			"enabled": true,
+			"id": 123,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_slime_hunter"
+		},
+		{
+			"enabled": true,
+			"id": 124,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_bubble_hunter"
+		},
+		{
+			"enabled": true,
+			"id": 125,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_best_game"
+		},
+		{
+			"enabled": true,
+			"id": 126,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_n1"
+		},
+		{
+			"enabled": true,
+			"id": 127,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_elven_cloak"
+		},
+		{
+			"enabled": false,
+			"id": 128,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_chocolate"
+		},
+		{
+			"enabled": false,
+			"id": 129,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_orcish_standard"
+		},
+		{
+			"enabled": false,
+			"id": 130,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_order_of_light"
+		},
+		{
+			"enabled": false,
+			"id": 131,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_bubble_wonk"
+		},
+		{
+			"enabled": false,
+			"id": 132,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_bubble_bouncer"
+		},
+		{
+			"enabled": false,
+			"id": 133,
+			"group": 0,
+			"premium": true,
+			"name": "regalia_bubble_happy"
+		},
+		{
+			"enabled": true,
+			"id": 134,
+			"group": 2,
+			"premium": true,
+			"name": "regalia_best_player"
+		},
+		{
+			"enabled": true,
+			"id": 135,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_food1"
+		},
+		{
+			"enabled": true,
+			"id": 136,
+			"group": 2,
+			"premium": true,
+			"name": "regalia_znak1"
+		},
+		{
+			"enabled": true,
+			"id": 137,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_bubble1"
+		},
+		{
+			"enabled": false,
+			"id": 138,
+			"group": 6,
+			"premium": false,
+			"name": "regalia_bat",
+			"eventive": "halloween"
+		},
+		{
+			"enabled": false,
+			"id": 139,
+			"group": 6,
+			"premium": false,
+			"name": "regalia_trick_or_treat",
+			"eventive": "halloween"
+		},
+		{
+			"enabled": false,
+			"id": 140,
+			"group": 6,
+			"premium": false,
+			"name": "regalia_happy_halloween",
+			"eventive": "halloween"
+		},
+		{
+			"enabled": true,
+			"id": 143,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_bubble5"
+		},
+		{
+			"enabled": true,
+			"id": 142,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_fantasy_glow"
+		},
+		{
+			"enabled": true,
+			"id": 144,
+			"group": 5,
+			"premium": false,
+			"name": "regalia_algeria"
+		},
+		{
+			"enabled": true,
+			"id": 145,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_luminosity"
+		},
+		{
+			"enabled": true,
+			"id": 146,
+			"group": 2,
+			"premium": false,
+			"name": "regalia_detroit_gamers"
+		},
+		{
+			"enabled": true,
+			"id": 147,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_fantasy_fur"
+		},
+		{
+			"enabled": true,
+			"id": 148,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_fantasy_zombie"
+		},
+		{
+			"enabled": true,
+			"id": 149,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_guitar"
+		},
+		{
+			"enabled": true,
+			"id": 150,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_rock_fest"
+		},
+		{
+			"enabled": true,
+			"id": 151,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_fire_sword"
+		},
+		{
+			"enabled": true,
+			"id": 152,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_nyan_cat"
+		},
+		{
+			"enabled": true,
+			"id": 153,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_poop"
+		},
+		{
+			"enabled": true,
+			"id": 154,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_puggy_huggy"
+		},
+		{
+			"enabled": true,
+			"id": 155,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_addicting_games"
+		},
+		{
+			"enabled": true,
+			"id": 156,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_cheese"
+		},
+		{
+			"enabled": true,
+			"id": 157,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_diep_io"
+		},
+		{
+			"enabled": true,
+			"id": 158,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_watermelon"
+		},
+		{
+			"enabled": true,
+			"id": 159,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_best_summer"
+		},
+		{
+			"enabled": true,
+			"id": 160,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_aloha_red"
+		},
+		{
+			"enabled": true,
+			"id": 161,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_aloha_blue"
+		},
+		{
+			"enabled": true,
+			"id": 162,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_life_buoy"
+		},
+		{
+			"enabled": true,
+			"id": 163,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_mermade"
+		},
+		{
+			"enabled": true,
+			"id": 164,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_jellyfish"
+		},
+		{
+			"enabled": true,
+			"id": 165,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_fish"
+		},
+		{
+			"enabled": true,
+			"id": 166,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_christmas_wreath"
+		},
+		{
+			"enabled": true,
+			"id": 167,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_merrychristmas"
+		},
+		{
+			"enabled": true,
+			"id": 168,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_santa"
+		},
+		{
+			"enabled": true,
+			"id": 169,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_hellbiker"
+		},
+		{
+			"enabled": true,
+			"id": 170,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_biker"
+		},
+		{
+			"enabled": true,
+			"id": 171,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_ellow_bot"
+		},
+		{
+			"enabled": true,
+			"id": 172,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_thief"
+		},
+		{
+			"enabled": true,
+			"id": 173,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_fast_cars"
+		},
+		{
+			"enabled": true,
+			"id": 174,
+			"group": 7,
+			"premium": true,
+			"name": "regalia_dollar"
+		}
+	],
+	"newses": {
+		"currentId": 5,
+		"currentName": "halloween",
+		"currentTime": 1761923451,
+		"newses": [
+			{ "enabled": false, "id": 1, "name": "test", "time": 1590962400 },
+			{
+				"enabled": false,
+				"id": 2,
+				"name": "season_wet_animal",
+				"time": 1593640800
+			},
+			{ "enabled": false, "id": 3, "name": "bubble_buff", "time": 1598479200 },
+			{
+				"enabled": false,
+				"id": 4,
+				"name": "season_wild_west",
+				"time": 1599084000
+			},
+			{ "enabled": true, "id": 5, "name": "halloween", "time": 1761923451 },
+			{
+				"enabled": false,
+				"id": 6,
+				"name": "season_starfall",
+				"time": 1605823200
+			},
+			{ "enabled": false, "id": 7, "name": "christmas", "time": 1637791200 },
+			{
+				"enabled": false,
+				"id": 8,
+				"name": "season_moon_mission",
+				"time": 1615391081
+			},
+			{ "enabled": false, "id": 9, "name": "arena_skins", "time": 1619010129 },
+			{
+				"enabled": false,
+				"id": 10,
+				"name": "tap_and_go_mobile",
+				"time": 1620899501
+			},
+			{ "enabled": false, "id": 11, "name": "ocean", "time": 1625421124 },
+			{
+				"enabled": false,
+				"id": 12,
+				"name": "world_snake_day",
+				"time": 1628702062
+			},
+			{ "enabled": false, "id": 13, "name": "dungeons", "time": 1632323160 },
+			{ "enabled": false, "id": 14, "name": "pets", "time": 1641678202 },
+			{
+				"enabled": false,
+				"id": 15,
+				"name": "season_spring_rock",
+				"time": 1648722757
+			},
+			{ "enabled": false, "id": 16, "name": "buy_vip", "time": 1653559959 },
+			{
+				"enabled": false,
+				"id": 17,
+				"name": "season_cube_world",
+				"time": 1659786393
+			},
+			{ "enabled": false, "id": 18, "name": "season_ag", "time": 1665926952 },
+			{
+				"enabled": false,
+				"id": 19,
+				"name": "royal_update",
+				"time": 1677944347
+			},
+			{
+				"enabled": false,
+				"id": 20,
+				"name": "season_summer",
+				"time": 1687617926
+			},
+			{ "enabled": false, "id": 21, "name": "new_pets", "time": 1697120862 },
+			{ "enabled": false, "id": 22, "name": "atlantida", "time": 1715783989 },
+			{ "enabled": false, "id": 23, "name": "new_pets_2", "time": 1738191832 },
+			{
+				"enabled": false,
+				"id": 24,
+				"name": "season_merry_christmas",
+				"time": 1736363339
+			},
+			{
+				"enabled": false,
+				"id": 25,
+				"name": "season_biker2025",
+				"time": 1745663805
+			},
+			{
+				"enabled": false,
+				"id": 26,
+				"name": "season_heist",
+				"time": 1753880819
+			},
+			{ "enabled": false, "id": 27, "name": "new_pets_3", "time": 1758886313 },
+			{ "enabled": false, "id": 28, "name": "fruit", "time": 1761923451 }
+		]
+	},
+	"aches": {
+		"aches": [
+			{
+				"id": 1,
+				"name": "Воин",
+				"description": "Число побежденных змей:",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_SIMPLE",
+				"elite": false,
+				"levels": [
+					{ "counter": 10, "diamonds": 1 },
+					{ "counter": 20, "diamonds": 1 },
+					{ "counter": 40, "diamonds": 2 },
+					{ "counter": 80, "diamonds": 2 },
+					{ "counter": 160, "diamonds": 3 },
+					{ "counter": 240, "diamonds": 3 },
+					{ "counter": 400, "diamonds": 4 },
+					{ "counter": 640, "diamonds": 4 },
+					{ "counter": 1200, "diamonds": 5 },
+					{ "counter": 2000, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 2,
+				"name": "Слонобой",
+				"description": "Число побед над крупными змеями:",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_BIG",
+				"elite": true,
+				"levels": [
+					{ "counter": 2, "diamonds": 2 },
+					{ "counter": 6, "diamonds": 2 },
+					{ "counter": 12, "diamonds": 2 },
+					{ "counter": 20, "diamonds": 2 },
+					{ "counter": 50, "diamonds": 4 },
+					{ "counter": 120, "diamonds": 4 },
+					{ "counter": 200, "diamonds": 5 },
+					{ "counter": 600, "diamonds": 5 },
+					{ "counter": 1200, "diamonds": 6 },
+					{ "counter": 2000, "diamonds": 8 }
+				]
+			},
+			{
+				"id": 3,
+				"name": "Растущий организм",
+				"description": "Проглочено еды в тоннах:",
+				"sessionReset": false,
+				"event": "AE_MASS",
+				"flag": "NO_TYPE",
+				"elite": false,
+				"levels": [
+					{ "counter": 10, "diamonds": 1 },
+					{ "counter": 20, "diamonds": 1 },
+					{ "counter": 40, "diamonds": 2 },
+					{ "counter": 100, "diamonds": 2 },
+					{ "counter": 200, "diamonds": 3 },
+					{ "counter": 400, "diamonds": 3 },
+					{ "counter": 1000, "diamonds": 4 },
+					{ "counter": 2000, "diamonds": 4 },
+					{ "counter": 4000, "diamonds": 5 },
+					{ "counter": 10000, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 4,
+				"name": "Жиробас",
+				"description": "Набрано более 100 тонн массы:",
+				"sessionReset": false,
+				"event": "AE_BIG_MASS",
+				"flag": "NO_TYPE",
+				"elite": true,
+				"levels": [
+					{ "counter": 1, "diamonds": 2 },
+					{ "counter": 2, "diamonds": 2 },
+					{ "counter": 3, "diamonds": 2 },
+					{ "counter": 4, "diamonds": 2 },
+					{ "counter": 5, "diamonds": 4 },
+					{ "counter": 10, "diamonds": 4 },
+					{ "counter": 15, "diamonds": 5 },
+					{ "counter": 25, "diamonds": 5 },
+					{ "counter": 50, "diamonds": 6 },
+					{ "counter": 100, "diamonds": 8 }
+				]
+			},
+			{
+				"id": 5,
+				"name": "Коротышка",
+				"description": "Набрано менее одной тонны массы:",
+				"sessionReset": false,
+				"event": "AE_DIE",
+				"dieType": "DIE_SMALL",
+				"elite": false,
+				"levels": [
+					{ "counter": 20, "diamonds": 1 },
+					{ "counter": 40, "diamonds": 1 },
+					{ "counter": 60, "diamonds": 2 },
+					{ "counter": 80, "diamonds": 2 },
+					{ "counter": 100, "diamonds": 3 },
+					{ "counter": 120, "diamonds": 3 },
+					{ "counter": 140, "diamonds": 4 },
+					{ "counter": 160, "diamonds": 4 },
+					{ "counter": 180, "diamonds": 5 },
+					{ "counter": 200, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 6,
+				"name": "Пожиратель Слизней",
+				"description": "Скушал слизней:",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_SLUG",
+				"elite": false,
+				"levels": [
+					{ "counter": 140, "diamonds": 1 },
+					{ "counter": 300, "diamonds": 1 },
+					{ "counter": 600, "diamonds": 2 },
+					{ "counter": 1200, "diamonds": 2 },
+					{ "counter": 2400, "diamonds": 3 },
+					{ "counter": 5000, "diamonds": 3 },
+					{ "counter": 10000, "diamonds": 4 },
+					{ "counter": 20000, "diamonds": 4 },
+					{ "counter": 40000, "diamonds": 5 },
+					{ "counter": 60000, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 7,
+				"name": "Пожиратель Жуж",
+				"description": "Скушал жуж:",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_JUJA",
+				"elite": false,
+				"levels": [
+					{ "counter": 5, "diamonds": 1 },
+					{ "counter": 10, "diamonds": 1 },
+					{ "counter": 20, "diamonds": 2 },
+					{ "counter": 40, "diamonds": 2 },
+					{ "counter": 80, "diamonds": 3 },
+					{ "counter": 150, "diamonds": 3 },
+					{ "counter": 300, "diamonds": 4 },
+					{ "counter": 600, "diamonds": 4 },
+					{ "counter": 1200, "diamonds": 5 },
+					{ "counter": 2400, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 8,
+				"name": "Взрыватель Баблов",
+				"description": "Взорвал баблов:",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_BUBBLE",
+				"elite": false,
+				"levels": [
+					{ "counter": 8, "diamonds": 1 },
+					{ "counter": 16, "diamonds": 1 },
+					{ "counter": 32, "diamonds": 2 },
+					{ "counter": 64, "diamonds": 2 },
+					{ "counter": 128, "diamonds": 3 },
+					{ "counter": 256, "diamonds": 3 },
+					{ "counter": 500, "diamonds": 4 },
+					{ "counter": 1000, "diamonds": 4 },
+					{ "counter": 2000, "diamonds": 5 },
+					{ "counter": 4000, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 9,
+				"name": "Летчик",
+				"description": "Совершил боевых вылетов жужей:",
+				"sessionReset": false,
+				"event": "AE_REINCARNATE",
+				"flag": "NO_TYPE",
+				"elite": false,
+				"levels": [
+					{ "counter": 2, "diamonds": 1 },
+					{ "counter": 4, "diamonds": 1 },
+					{ "counter": 8, "diamonds": 2 },
+					{ "counter": 16, "diamonds": 2 },
+					{ "counter": 32, "diamonds": 3 },
+					{ "counter": 64, "diamonds": 3 },
+					{ "counter": 128, "diamonds": 4 },
+					{ "counter": 256, "diamonds": 4 },
+					{ "counter": 512, "diamonds": 5 },
+					{ "counter": 1024, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 10,
+				"name": "Ангел Смерти",
+				"description": "Совершил успешных сбитий вражеских жуж:",
+				"sessionReset": false,
+				"event": "AE_JUJA_HIT",
+				"flag": "NO_TYPE",
+				"elite": true,
+				"levels": [
+					{ "counter": 2, "diamonds": 2 },
+					{ "counter": 4, "diamonds": 2 },
+					{ "counter": 8, "diamonds": 2 },
+					{ "counter": 16, "diamonds": 2 },
+					{ "counter": 32, "diamonds": 4 },
+					{ "counter": 64, "diamonds": 4 },
+					{ "counter": 128, "diamonds": 5 },
+					{ "counter": 256, "diamonds": 5 },
+					{ "counter": 512, "diamonds": 6 },
+					{ "counter": 1024, "diamonds": 8 }
+				]
+			},
+			{
+				"id": 11,
+				"name": "Камикадзе",
+				"description": "Врезался в гору или край карты:",
+				"sessionReset": false,
+				"event": "AE_DIE",
+				"dieType": "DIE_BY_STONE",
+				"elite": false,
+				"levels": [
+					{ "counter": 4, "diamonds": 1 },
+					{ "counter": 8, "diamonds": 1 },
+					{ "counter": 15, "diamonds": 2 },
+					{ "counter": 25, "diamonds": 2 },
+					{ "counter": 45, "diamonds": 3 },
+					{ "counter": 75, "diamonds": 3 },
+					{ "counter": 100, "diamonds": 4 },
+					{ "counter": 150, "diamonds": 4 },
+					{ "counter": 250, "diamonds": 5 },
+					{ "counter": 500, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 12,
+				"name": "Ниндзя",
+				"description": "Совершенные убийства змей с ускорением:",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_ACCELERATING",
+				"elite": false,
+				"levels": [
+					{ "counter": 6, "diamonds": 1 },
+					{ "counter": 12, "diamonds": 1 },
+					{ "counter": 18, "diamonds": 2 },
+					{ "counter": 30, "diamonds": 2 },
+					{ "counter": 60, "diamonds": 3 },
+					{ "counter": 120, "diamonds": 3 },
+					{ "counter": 200, "diamonds": 4 },
+					{ "counter": 600, "diamonds": 4 },
+					{ "counter": 1200, "diamonds": 5 },
+					{ "counter": 2000, "diamonds": 6 }
+				]
+			},
+			{
+				"id": 13,
+				"name": "Стратег",
+				"description": "Задушил врагов в кольце всего:",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_SURROUNDING",
+				"elite": true,
+				"levels": [
+					{ "counter": 10, "diamonds": 2 },
+					{ "counter": 25, "diamonds": 2 },
+					{ "counter": 50, "diamonds": 2 },
+					{ "counter": 120, "diamonds": 2 },
+					{ "counter": 250, "diamonds": 4 },
+					{ "counter": 500, "diamonds": 4 },
+					{ "counter": 1000, "diamonds": 5 },
+					{ "counter": 2000, "diamonds": 5 },
+					{ "counter": 4000, "diamonds": 6 },
+					{ "counter": 8000, "diamonds": 8 }
+				]
+			},
+			{
+				"id": 14,
+				"name": "Тактик",
+				"description": "Задушил врагов в кольце за одну игру:",
+				"sessionReset": true,
+				"event": "AE_KILL",
+				"killType": "KILL_SURROUNDING",
+				"elite": true,
+				"levels": [
+					{ "counter": 4, "diamonds": 2 },
+					{ "counter": 8, "diamonds": 2 },
+					{ "counter": 12, "diamonds": 2 },
+					{ "counter": 20, "diamonds": 2 },
+					{ "counter": 30, "diamonds": 4 },
+					{ "counter": 40, "diamonds": 4 },
+					{ "counter": 50, "diamonds": 5 },
+					{ "counter": 60, "diamonds": 5 },
+					{ "counter": 80, "diamonds": 6 },
+					{ "counter": 100, "diamonds": 8 }
+				]
+			},
+			{
+				"id": 15,
+				"name": "Кронпринц",
+				"description": "Собрано корон всего:",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_CROWN",
+				"elite": true,
+				"levels": [
+					{ "counter": 20, "diamonds": 2 },
+					{ "counter": 50, "diamonds": 2 },
+					{ "counter": 100, "diamonds": 2 },
+					{ "counter": 200, "diamonds": 2 },
+					{ "counter": 400, "diamonds": 4 },
+					{ "counter": 750, "diamonds": 4 },
+					{ "counter": 1300, "diamonds": 5 },
+					{ "counter": 2000, "diamonds": 5 },
+					{ "counter": 3000, "diamonds": 6 },
+					{ "counter": 5000, "diamonds": 8 }
+				]
+			},
+			{
+				"id": 16,
+				"name": "Наследник",
+				"description": "Собрано корон за одну игру:",
+				"sessionReset": true,
+				"event": "AE_PICK",
+				"creatureType": "CT_CROWN",
+				"elite": true,
+				"levels": [
+					{ "counter": 12, "diamonds": 2 },
+					{ "counter": 20, "diamonds": 2 },
+					{ "counter": 30, "diamonds": 2 },
+					{ "counter": 40, "diamonds": 2 },
+					{ "counter": 50, "diamonds": 4 },
+					{ "counter": 60, "diamonds": 4 },
+					{ "counter": 70, "diamonds": 5 },
+					{ "counter": 80, "diamonds": 5 },
+					{ "counter": 90, "diamonds": 6 },
+					{ "counter": 100, "diamonds": 8 }
+				]
+			},
+			{
+				"id": 17,
+				"name": "Смотритель",
+				"description": "Посмотрел рекламу:",
+				"sessionReset": false,
+				"event": "AE_AD_VIEW",
+				"flag": "NO_TYPE",
+				"elite": false,
+				"levels": [
+					{ "counter": 20, "diamonds": 1 },
+					{ "counter": 40, "diamonds": 1 },
+					{ "counter": 80, "diamonds": 2 },
+					{ "counter": 160, "diamonds": 2 },
+					{ "counter": 240, "diamonds": 3 },
+					{ "counter": 360, "diamonds": 3 },
+					{ "counter": 480, "diamonds": 4 },
+					{ "counter": 640, "diamonds": 4 },
+					{ "counter": 800, "diamonds": 5 },
+					{ "counter": 1000, "diamonds": 6 }
+				]
+			}
+		],
+		"ordinaryRewards": [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 6 ],
+		"eliteRewards": [ 2, 2, 2, 2, 4, 4, 5, 5, 6, 8 ],
+		"smallMass": 1000,
+		"bigMass": 100000,
+		"surroundDetectonSum": 6.28
+	},
+	"smiles": {
+		"smiles": [
+			{ "name": "friend", "image": "", "weight": 100, "auto": false },
+			{ "name": "eat", "image": "", "weight": 0, "auto": false },
+			{ "name": "surrender", "image": "", "weight": 0, "auto": false },
+			{ "name": "angry", "image": "", "weight": 0, "auto": false },
+			{ "name": "abuse", "image": "", "weight": 0, "auto": false },
+			{ "name": "skull", "image": "", "weight": 0, "auto": false },
+			{ "name": "saint", "image": "", "weight": 100, "auto": false },
+			{ "name": "surround", "image": "", "weight": 0, "auto": false },
+			{ "name": "target", "image": "", "weight": 0, "auto": false },
+			{ "name": "sos", "image": "", "weight": 0, "auto": false },
+			{ "name": "cry", "image": "", "weight": 0, "auto": false },
+			{ "name": "laugh", "image": "", "weight": 100, "auto": false },
+			{ "name": "love", "image": "", "weight": 100, "auto": false },
+			{ "name": "sad", "image": "", "weight": 0, "auto": false },
+			{ "name": "sorry", "image": "", "weight": 0, "auto": false }
+		],
+		"counter": 10,
+		"time": 30,
+		"cooldown": 1,
+		"autoRadius": 100.0,
+		"autoCooldown": { "min": 5.0, "max": 10.0 }
+	},
+	"recommendations": [
+		{ "type": "RT_PLAY_JUJA", "counter": 0, "cooldownHr": 1, "shows": 10 },
+		{
+			"type": "RT_INVITE_AFTER_DEATH",
+			"counter": 0,
+			"cooldownHr": 1,
+			"shows": 10
+		},
+		{ "type": "RT_FRIENDS_1", "counter": 0, "cooldownHr": 1, "shows": 10 },
+		{ "type": "RT_FRIENDS_2", "counter": 0, "cooldownHr": 1, "shows": 10 },
+		{
+			"type": "RT_ACCEPT_FRIEND_INVITE",
+			"counter": 0,
+			"cooldownHr": 0,
+			"shows": 10
+		},
+		{
+			"type": "RT_PLAY_WITH_FRIEND",
+			"counter": 0,
+			"cooldownHr": 1,
+			"shows": 10
+		},
+		{
+			"type": "RT_RATING_CALCULATION_1",
+			"counter": 0,
+			"cooldownHr": 24,
+			"shows": 10
+		},
+		{
+			"type": "RT_RATING_CALCULATION_2",
+			"counter": 0,
+			"cooldownHr": 0,
+			"shows": 10
+		},
+		{
+			"type": "RT_REGISTRATION_BEFORE_ARENA",
+			"counter": 0,
+			"cooldownHr": 0,
+			"shows": 10
+		}
+	],
+	"arenaSkins": [
+		{ "id": 0, "name": "Default", "type": "ORDINARY", "enabled": true },
+		{ "id": 1, "name": "Desert", "type": "PREMIUM", "enabled": true },
+		{ "id": 2, "name": "Forest", "type": "PREMIUM", "enabled": true },
+		{
+			"id": 3,
+			"name": "NewYear",
+			"type": "EVENTIVE",
+			"enabled": false,
+			"eventive": "christmas"
+		},
+		{
+			"id": 4,
+			"name": "Halloween",
+			"type": "EVENTIVE",
+			"enabled": false,
+			"eventive": "halloween"
+		},
+		{ "id": 5, "name": "DungeonSlug", "type": "ORDINARY", "enabled": false },
+		{ "id": 6, "name": "DungeonBubble", "type": "ORDINARY", "enabled": false },
+		{ "id": 7, "name": "DungeonJuja", "type": "ORDINARY", "enabled": false }
+	],
+	"gifts": [
+		{
+			"id": 0,
+			"name": "Skin arena VIP",
+			"createdBefore": 0,
+			"premium": 3,
+			"diamonds": 0,
+			"gold": 0,
+			"exp": 0,
+			"enabled": false
+		},
+		{
+			"id": 1,
+			"name": "reconnect fail",
+			"createdBefore": 1675987200,
+			"premium": 0,
+			"diamonds": 200,
+			"gold": 1000,
+			"exp": 0,
+			"enabled": true
+		}
+	],
+	"kingHunt": {
+		"mass": 100000,
+		"players": 3,
+		"playersDegenerate": 20,
+		"cooldown": 60.0,
+		"vipCooldownDays": 7
+	},
+	"pets": {
+		"petLevels": [ 20, 40, 60, 100 ],
+		"bonusFactors": [ 80, 80, 80, 10, 100, 30, 10, 25 ],
+		"petTypes": [
+			{
+				"type": "PT_ORDINARY",
+				"chance": 100.0,
+				"realChance": 100.0,
+				"counter": 1,
+				"food": 20,
+				"factor": 30
+			},
+			{
+				"type": "PT_RARE",
+				"chance": 31.0,
+				"realChance": 40.0,
+				"counter": 4,
+				"food": 40,
+				"factor": 50
+			},
+			{
+				"type": "PT_EPIC",
+				"chance": 11.5,
+				"realChance": 20.0,
+				"counter": 7,
+				"food": 125,
+				"factor": 70
+			},
+			{
+				"type": "PT_LEGENDARY",
+				"chance": 4.6,
+				"realChance": 10.0,
+				"counter": 13,
+				"food": 400,
+				"factor": 100
+			}
+		],
+		"rages": [
+			{ "toFood": 80, "hurtMe": 30, "hurtOther": 5 },
+			{ "toFood": 60, "hurtMe": 50, "hurtOther": 15 },
+			{ "toFood": 30, "hurtMe": 100, "hurtOther": 30 }
+		],
+		"pets": [
+			{
+				"id": 1,
+				"name": "heart",
+				"type": "PT_ORDINARY",
+				"bonus": "BT_ENTOMOLOGIST",
+				"factor": 100,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 1.0,
+				"hungerTime": { "min": 20.0, "max": 30.0 },
+				"foodFull": { "min": 20.0, "max": 40.0 },
+				"fragFullnessPercent": 100,
+				"rage": "RAGE_LOW",
+				"x2Rate": "none"
+			},
+			{
+				"id": 2,
+				"name": "striped",
+				"type": "PT_ORDINARY",
+				"bonus": "BT_MAGNET",
+				"factor": 100,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 1.1,
+				"hungerTime": { "min": 20.0, "max": 30.0 },
+				"foodFull": { "min": 80.0, "max": 160.0 },
+				"fragFullnessPercent": 50,
+				"rage": "RAGE_LOW",
+				"x2Rate": "none"
+			},
+			{
+				"id": 3,
+				"name": "water",
+				"type": "PT_RARE",
+				"bonus": "BTE_BONUS_TIME",
+				"factor": 50,
+				"bonus2": "BT_DEVOURER",
+				"factor2": 50,
+				"speedFactor": 1.0,
+				"hungerTime": { "min": 30.0, "max": 40.0 },
+				"foodFull": { "min": 20.0, "max": 40.0 },
+				"fragFullnessPercent": 40,
+				"rage": "RAGE_LOW",
+				"x2Rate": "none"
+			},
+			{
+				"id": 4,
+				"name": "lightning",
+				"type": "PT_RARE",
+				"bonus": "BT_LIGHTNING",
+				"factor": 100,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 1.2,
+				"hungerTime": { "min": 10.0, "max": 20.0 },
+				"foodFull": { "min": 20.0, "max": 40.0 },
+				"fragFullnessPercent": 20,
+				"rage": "RAGE_NORMAL",
+				"x2Rate": "none"
+			},
+			{
+				"id": 5,
+				"name": "armor",
+				"type": "PT_EPIC",
+				"bonus": "BT_DEVOURER",
+				"factor": 100,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 0.8,
+				"hungerTime": { "min": 30.0, "max": 40.0 },
+				"foodFull": { "min": 80.0, "max": 160.0 },
+				"fragFullnessPercent": 25,
+				"rage": "RAGE_HIGH",
+				"x2Rate": "none"
+			},
+			{
+				"id": 6,
+				"name": "lucky",
+				"type": "PT_EPIC",
+				"bonus": "BTE_BONUS_TIME",
+				"factor": 100,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 1.1,
+				"hungerTime": { "min": 20.0, "max": 30.0 },
+				"foodFull": { "min": 40.0, "max": 80.0 },
+				"fragFullnessPercent": 50,
+				"rage": "RAGE_LOW",
+				"x2Rate": "none"
+			},
+			{
+				"id": 7,
+				"name": "moon",
+				"type": "PT_EPIC",
+				"bonus": "BT_ENTOMOLOGIST",
+				"factor": 70,
+				"bonus2": "BT_MAGNET",
+				"factor2": 30,
+				"speedFactor": 0.8,
+				"hungerTime": { "min": 30.0, "max": 40.0 },
+				"foodFull": { "min": 40.0, "max": 80.0 },
+				"fragFullnessPercent": 50,
+				"rage": "RAGE_LOW",
+				"x2Rate": "none"
+			},
+			{
+				"id": 8,
+				"name": "cross",
+				"type": "PT_LEGENDARY",
+				"bonus": "BT_VIEWER",
+				"factor": 100,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 0.9,
+				"hungerTime": { "min": 20.0, "max": 30.0 },
+				"foodFull": { "min": 80.0, "max": 160.0 },
+				"fragFullnessPercent": 25,
+				"rage": "RAGE_NORMAL",
+				"x2Rate": "none"
+			},
+			{
+				"id": 9,
+				"name": "atomic",
+				"type": "PT_LEGENDARY",
+				"bonus": "BTE_SPEED",
+				"factor": 100,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 1.2,
+				"hungerTime": { "min": 10.0, "max": 20.0 },
+				"foodFull": { "min": 80.0, "max": 160.0 },
+				"fragFullnessPercent": 30,
+				"rage": "RAGE_HIGH",
+				"x2Rate": "none"
+			},
+			{
+				"id": 10,
+				"name": "skull",
+				"type": "PT_LEGENDARY",
+				"bonus": "BTE_STEERING_RADIUS",
+				"factor": 100,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 1.1,
+				"hungerTime": { "min": 10.0, "max": 20.0 },
+				"foodFull": { "min": 40.0, "max": 80.0 },
+				"fragFullnessPercent": 20,
+				"rage": "RAGE_HIGH",
+				"x2Rate": "none"
+			},
+			{
+				"id": 11,
+				"name": "bark_beetle",
+				"type": "PT_RARE",
+				"bonus": "BT_VIEWER",
+				"factor": 100,
+				"bonus2": "BT_DEVOURER",
+				"factor2": 30,
+				"speedFactor": 1.2,
+				"hungerTime": { "min": 10.0, "max": 20.0 },
+				"foodFull": { "min": 80.0, "max": 160.0 },
+				"fragFullnessPercent": 25,
+				"rage": "RAGE_NORMAL",
+				"x2Rate": "none"
+			},
+			{
+				"id": 12,
+				"name": "evacuator",
+				"type": "PT_EPIC",
+				"bonus": "BT_LIGHTNING",
+				"factor": 60,
+				"bonus2": "BTE_BONUS_TIME",
+				"factor2": 60,
+				"speedFactor": 1.0,
+				"hungerTime": { "min": 30.0, "max": 40.0 },
+				"foodFull": { "min": 20.0, "max": 40.0 },
+				"fragFullnessPercent": 40,
+				"rage": "RAGE_LOW",
+				"x2Rate": "none"
+			},
+			{
+				"id": 13,
+				"name": "alien",
+				"type": "PT_LEGENDARY",
+				"bonus": "BTE_SPEED",
+				"factor": 50,
+				"bonus2": "BT_DEVOURER",
+				"factor2": 63,
+				"speedFactor": 0.8,
+				"hungerTime": { "min": 20.0, "max": 30.0 },
+				"foodFull": { "min": 40.0, "max": 80.0 },
+				"fragFullnessPercent": 50,
+				"rage": "RAGE_NORMAL",
+				"x2Rate": "none"
+			},
+			{
+				"id": 14,
+				"name": "hunter",
+				"type": "PT_LEGENDARY",
+				"bonus": "BT_MAGNET",
+				"factor": 80,
+				"bonus2": "BTE_STEERING_RADIUS",
+				"factor2": 30,
+				"speedFactor": 1.1,
+				"hungerTime": { "min": 20.0, "max": 30.0 },
+				"foodFull": { "min": 80.0, "max": 160.0 },
+				"fragFullnessPercent": 60,
+				"rage": "RAGE_HIGH",
+				"x2Rate": "none"
+			},
+			{
+				"id": 15,
+				"name": "knight",
+				"type": "PT_EPIC",
+				"bonus": "BTE_BONUS_TIME",
+				"factor": 80,
+				"bonus2": "BT_MAGNET",
+				"factor2": 63,
+				"speedFactor": 0.8,
+				"hungerTime": { "min": 20.0, "max": 30.0 },
+				"foodFull": { "min": 40.0, "max": 80.0 },
+				"fragFullnessPercent": 50,
+				"rage": "RAGE_LOW",
+				"x2Rate": "none"
+			},
+			{
+				"id": 16,
+				"name": "steel",
+				"type": "PT_LEGENDARY",
+				"bonus": "BT_VIEWER",
+				"factor": 76,
+				"bonus2": "BTE_SPEED",
+				"factor2": 50,
+				"speedFactor": 1.25,
+				"hungerTime": { "min": 10.0, "max": 20.0 },
+				"foodFull": { "min": 20.0, "max": 40.0 },
+				"fragFullnessPercent": 30,
+				"rage": "RAGE_HIGH",
+				"x2Rate": "none"
+			},
+			{
+				"id": 17,
+				"name": "ground",
+				"type": "PT_EPIC",
+				"bonus": "BT_MAGNET",
+				"factor": 142,
+				"bonus2": "BTE_BONUSES",
+				"factor2": 0,
+				"speedFactor": 0.8,
+				"hungerTime": { "min": 10.0, "max": 15.0 },
+				"foodFull": { "min": 40.0, "max": 80.0 },
+				"fragFullnessPercent": 50,
+				"rage": "RAGE_LOW",
+				"x2Rate": "x2 pets"
+			},
+			{
+				"id": 18,
+				"name": "diamond",
+				"type": "PT_LEGENDARY",
+				"bonus": "BTE_STEERING_RADIUS",
+				"factor": 40,
+				"bonus2": "BT_DEVOURER",
+				"factor2": 100,
+				"speedFactor": 1.0,
+				"hungerTime": { "min": 10.0, "max": 15.0 },
+				"foodFull": { "min": 80.0, "max": 160.0 },
+				"fragFullnessPercent": 50,
+				"rage": "RAGE_NORMAL",
+				"x2Rate": "x2 pets"
+			}
+		],
+		"squadLevels": [
+			{
+				"level": 1,
+				"rebirthTime": 210,
+				"livingTime": 30,
+				"upgradeGold": 0,
+				"upgradeFood": 0,
+				"boostGold": 250,
+				"boostFood": 10
+			},
+			{
+				"level": 2,
+				"rebirthTime": 191,
+				"livingTime": 32,
+				"upgradeGold": 2500,
+				"upgradeFood": 150,
+				"boostGold": 300,
+				"boostFood": 12
+			},
+			{
+				"level": 3,
+				"rebirthTime": 174,
+				"livingTime": 35,
+				"upgradeGold": 3375,
+				"upgradeFood": 200,
+				"boostGold": 360,
+				"boostFood": 14
+			},
+			{
+				"level": 4,
+				"rebirthTime": 158,
+				"livingTime": 38,
+				"upgradeGold": 4560,
+				"upgradeFood": 260,
+				"boostGold": 430,
+				"boostFood": 16
+			},
+			{
+				"level": 5,
+				"rebirthTime": 144,
+				"livingTime": 41,
+				"upgradeGold": 6200,
+				"upgradeFood": 340,
+				"boostGold": 520,
+				"boostFood": 18
+			},
+			{
+				"level": 6,
+				"rebirthTime": 131,
+				"livingTime": 44,
+				"upgradeGold": 8400,
+				"upgradeFood": 440,
+				"boostGold": 620,
+				"boostFood": 20
+			},
+			{
+				"level": 7,
+				"rebirthTime": 119,
+				"livingTime": 48,
+				"upgradeGold": 11300,
+				"upgradeFood": 570,
+				"boostGold": 740,
+				"boostFood": 25
+			},
+			{
+				"level": 8,
+				"rebirthTime": 109,
+				"livingTime": 51,
+				"upgradeGold": 15300,
+				"upgradeFood": 740,
+				"boostGold": 890,
+				"boostFood": 30
+			},
+			{
+				"level": 9,
+				"rebirthTime": 99,
+				"livingTime": 56,
+				"upgradeGold": 20700,
+				"upgradeFood": 950,
+				"boostGold": 1070,
+				"boostFood": 35
+			},
+			{
+				"level": 10,
+				"rebirthTime": 90,
+				"livingTime": 60,
+				"upgradeGold": 27900,
+				"upgradeFood": 1250,
+				"boostGold": 1280,
+				"boostFood": 40
+			},
+			{
+				"level": 11,
+				"rebirthTime": 82,
+				"livingTime": 65,
+				"upgradeGold": 38000,
+				"upgradeFood": 1650,
+				"boostGold": 1540,
+				"boostFood": 45
+			},
+			{
+				"level": 12,
+				"rebirthTime": 74,
+				"livingTime": 70,
+				"upgradeGold": 51000,
+				"upgradeFood": 2100,
+				"boostGold": 1850,
+				"boostFood": 50
+			},
+			{
+				"level": 13,
+				"rebirthTime": 68,
+				"livingTime": 76,
+				"upgradeGold": 69000,
+				"upgradeFood": 2700,
+				"boostGold": 2200,
+				"boostFood": 60
+			},
+			{
+				"level": 14,
+				"rebirthTime": 62,
+				"livingTime": 82,
+				"upgradeGold": 93000,
+				"upgradeFood": 3500,
+				"boostGold": 2600,
+				"boostFood": 70
+			},
+			{
+				"level": 15,
+				"rebirthTime": 56,
+				"livingTime": 88,
+				"upgradeGold": 126000,
+				"upgradeFood": 4600,
+				"boostGold": 3100,
+				"boostFood": 80
+			},
+			{
+				"level": 16,
+				"rebirthTime": 51,
+				"livingTime": 95,
+				"upgradeGold": 170000,
+				"upgradeFood": 5000,
+				"boostGold": 3700,
+				"boostFood": 90
+			},
+			{
+				"level": 17,
+				"rebirthTime": 46,
+				"livingTime": 103,
+				"upgradeGold": 230000,
+				"upgradeFood": 5200,
+				"boostGold": 4400,
+				"boostFood": 105
+			},
+			{
+				"level": 18,
+				"rebirthTime": 42,
+				"livingTime": 111,
+				"upgradeGold": 310000,
+				"upgradeFood": 5500,
+				"boostGold": 5300,
+				"boostFood": 120
+			},
+			{
+				"level": 19,
+				"rebirthTime": 38,
+				"livingTime": 120,
+				"upgradeGold": 420000,
+				"upgradeFood": 5800,
+				"boostGold": 6400,
+				"boostFood": 140
+			},
+			{
+				"level": 20,
+				"rebirthTime": 30,
+				"livingTime": 130,
+				"upgradeGold": 500000,
+				"upgradeFood": 6000,
+				"boostGold": 10000,
+				"boostFood": 160
+			}
+		],
+		"livingTimeRebirth": 10,
+		"petBoxCost": 99,
+		"upgrageCosts": [ 0, 2, 5, 15 ],
+		"slotCosts": [ 0, 5000, 25000 ]
+	},
+	"missions": {
+		"missionsPerDays": [
+			{ "starting": 4, "regular": 0 },
+			{ "starting": 4, "regular": 0 },
+			{ "starting": 3, "regular": 1 },
+			{ "starting": 3, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 2, "regular": 1 },
+			{ "starting": 1, "regular": 1 },
+			{ "starting": 1, "regular": 1 },
+			{ "starting": 1, "regular": 1 }
+		],
+		"missions": [
+			{
+				"id": 1,
+				"regular": false,
+				"description": "Набрать N массы",
+				"sessionReset": false,
+				"event": "AE_MASS_KG",
+				"flag": "NO_TYPE",
+				"counter": { "min": 3000, "max": 3000 },
+				"missions": { "min": 0, "max": 4 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 2,
+				"regular": false,
+				"description": "Съесть N слизней",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_SLUG",
+				"counter": { "min": 5, "max": 5 },
+				"missions": { "min": 1, "max": 4 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 3,
+				"regular": false,
+				"description": "Съесть N баблов",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_BUBBLE",
+				"counter": { "min": 3, "max": 3 },
+				"missions": { "min": 2, "max": 4 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 4,
+				"regular": false,
+				"description": "Убить N змей",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_SIMPLE",
+				"counter": { "min": 1, "max": 1 },
+				"missions": { "min": 3, "max": 4 },
+				"weight": 100,
+				"chestType": "CT_GOLD"
+			},
+			{
+				"id": 5,
+				"regular": false,
+				"description": "Набрать N массы",
+				"sessionReset": false,
+				"event": "AE_MASS_KG",
+				"flag": "NO_TYPE",
+				"counter": { "min": 10000, "max": 10000 },
+				"missions": { "min": 4, "max": 11 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 6,
+				"regular": false,
+				"description": "Убить N змей",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_SIMPLE",
+				"counter": { "min": 2, "max": 2 },
+				"missions": { "min": 4, "max": 11 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 7,
+				"regular": false,
+				"description": "Съесть N слизней",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_SLUG",
+				"counter": { "min": 30, "max": 30 },
+				"missions": { "min": 4, "max": 11 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 8,
+				"regular": false,
+				"description": "Съесть N баблов",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_BUBBLE",
+				"counter": { "min": 5, "max": 5 },
+				"missions": { "min": 4, "max": 11 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 9,
+				"regular": false,
+				"description": "Съесть N жуж",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_JUJA",
+				"counter": { "min": 2, "max": 2 },
+				"missions": { "min": 4, "max": 11 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 10,
+				"regular": false,
+				"description": "Собрать N корон",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_CROWN",
+				"counter": { "min": 2, "max": 2 },
+				"missions": { "min": 4, "max": 11 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 11,
+				"regular": false,
+				"description": "Окружить и убить N змей",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_SURROUNDING",
+				"counter": { "min": 3, "max": 6 },
+				"missions": { "min": 11, "max": 30 },
+				"weight": 100,
+				"chestType": "CT_GOLD"
+			},
+			{
+				"id": 12,
+				"regular": false,
+				"description": "Набрать N массы",
+				"sessionReset": false,
+				"event": "AE_MASS_KG",
+				"flag": "NO_TYPE",
+				"counter": { "min": 15000, "max": 25000 },
+				"missions": { "min": 11, "max": 30 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 13,
+				"regular": false,
+				"description": "Убить N змей",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_SIMPLE",
+				"counter": { "min": 8, "max": 12 },
+				"missions": { "min": 11, "max": 30 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 14,
+				"regular": false,
+				"description": "Съесть N слизней",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_SLUG",
+				"counter": { "min": 50, "max": 100 },
+				"missions": { "min": 11, "max": 30 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 15,
+				"regular": false,
+				"description": "Съесть N баблов",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_BUBBLE",
+				"counter": { "min": 8, "max": 12 },
+				"missions": { "min": 11, "max": 30 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 16,
+				"regular": false,
+				"description": "Съесть N жуж",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_JUJA",
+				"counter": { "min": 4, "max": 8 },
+				"missions": { "min": 11, "max": 30 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 17,
+				"regular": false,
+				"description": "Окружить и убить N змей",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_SURROUNDING",
+				"counter": { "min": 5, "max": 10 },
+				"missions": { "min": 31, "max": 1000000 },
+				"weight": 100,
+				"chestType": "CT_GOLD"
+			},
+			{
+				"id": 18,
+				"regular": false,
+				"description": "Набрать N массы",
+				"sessionReset": false,
+				"event": "AE_MASS_KG",
+				"flag": "NO_TYPE",
+				"counter": { "min": 30000, "max": 50000 },
+				"missions": { "min": 31, "max": 1000000 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 19,
+				"regular": false,
+				"description": "Убить N змей",
+				"sessionReset": false,
+				"event": "AE_KILL",
+				"killType": "KILL_SIMPLE",
+				"counter": { "min": 10, "max": 15 },
+				"missions": { "min": 31, "max": 1000000 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 20,
+				"regular": false,
+				"description": "Съесть N слизней",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_SLUG",
+				"counter": { "min": 100, "max": 300 },
+				"missions": { "min": 31, "max": 1000000 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 21,
+				"regular": false,
+				"description": "Съесть N баблов",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_BUBBLE",
+				"counter": { "min": 10, "max": 15 },
+				"missions": { "min": 31, "max": 1000000 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 22,
+				"regular": false,
+				"description": "Съесть N жуж",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_JUJA",
+				"counter": { "min": 5, "max": 10 },
+				"missions": { "min": 31, "max": 1000000 },
+				"weight": 100,
+				"chestType": "CT_IRON"
+			},
+			{
+				"id": 23,
+				"regular": true,
+				"description": "Собрать N корон",
+				"sessionReset": false,
+				"event": "AE_PICK",
+				"creatureType": "CT_CROWN",
+				"counter": { "min": 10, "max": 10 },
+				"missions": { "min": 0, "max": 1000000 },
+				"weight": 100,
+				"chestType": "CT_ROYAL"
+			}
+		],
+		"cooldown": { "starting": 300, "regular": 1800 },
+		"randomSkins": 30
+	},
+	"webReward": { "premium": 1, "gold": 5000, "diamonds": 250 },
+	"playWithFriendReward": { "premium": 1 },
+	"promoReward": {
+		"enabled": false,
+		"source": "twitch",
+		"campaign": "",
+		"premium": 2,
+		"diamonds": 500,
+		"gold": 2000,
+		"skinId": 0
+	},
+	"sharings": [ { "ordinary": 0, "rare": 4, "epic": 2 } ],
+	"adPrm": { "gameScore": 10, "minuteScore": 10, "scoreMax": 30 },
+	"chatPrm": {
+		"rooms": 100,
+		"usersInRoom": 100,
+		"historySize": 100,
+		"historyDays": 3,
+		"privateHistoryDays": 2,
+		"packetDelay": 5,
+		"requestTimeout": 30,
+		"tickMs": 10,
+		"tickDelay": 300,
+		"saveDelay": 1800,
+		"useTime": 1800,
+		"kickTime": 1200,
+		"adminName": "Administrator"
+	},
+	"migration": {
+		"delay": 30,
+		"groupDelay": 10,
+		"checkDelay": 120,
+		"escapeTime": 3
+	},
+	"cheat": {
+		"addExp": 700,
+		"addGold": 10000,
+		"addDimonds": 1000,
+		"addCrowns": 7,
+		"addKeys": 10
+	},
+	"bot": {
+		"moveStepFine": 2.0,
+		"obstacleDistanceMax": 200.0,
+		"obstacleDistanceNear": 30.0,
+		"obstacleAddition": 10.0,
+		"canSteerRadiusFactor": 1.1,
+		"enemyHeadOffset": 20.0,
+		"grainedAiDistance": 80.0,
+		"foodValueDistance": 15.0,
+		"centerValue": 0.001,
+		"centerValueHist": 2.0,
+		"targetDistanceMin": 80.0,
+		"targetHist": 3.0,
+		"bonusValue": 200.0,
+		"targetCreatureFactor": 0.05,
+		"attackBubble": false,
+		"bubbleRadius": 30.0,
+		"accelerationForSnake": false,
+		"accelerationForFood": false,
+		"accelerationForCreature": false,
+		"valueToAccelerate": 20,
+		"accelerationPause": { "min": 15.0, "max": 20.0 },
+		"attackOffset": 50.0,
+		"headAvrTau": 0.001,
+		"headDeltaMin": 100.0,
+		"cycledTime": 30.0,
+		"initialMasses": [
+			{ "first": 4, "second": 6 },
+			{ "first": 5, "second": 6 },
+			{ "first": 6, "second": 11 },
+			{ "first": 7, "second": 16 },
+			{ "first": 8, "second": 27 },
+			{ "first": 9, "second": 46 },
+			{ "first": 10, "second": 64 },
+			{ "first": 11, "second": 70 },
+			{ "first": 12, "second": 96 },
+			{ "first": 13, "second": 84 },
+			{ "first": 14, "second": 56 },
+			{ "first": 15, "second": 18 }
+		],
+		"setMassIterations": 1000,
+		"skipRadiusFactor": 1.2,
+		"skipFrameTimeMs": 6,
+		"snowBotAttack": false,
+		"eventBots": [
+			{ "skinId": 100, "flagId": 41, "eventive": "christmas" },
+			{ "skinId": 26, "flagId": 18, "eventive": "halloween" }
+		],
+		"enableSnowBubble": "christmas",
+		"enableHalloweenBubble": "halloween",
+		"regaliaRate": 0.1,
+		"snowBotRate": 0.1,
+		"updateControlPeriod": 1.0,
+		"autoBotDelay": 0.4,
+		"targetForceDelay": 3.0
+	},
+	"androidAdMob": {
+		"videoId": "ca-app-pub-2794858347523060/6127074593",
+		"interstitialId": "ca-app-pub-2794858347523060/7523916744",
+		"bannerId": "ca-app-pub-2794858347523060/3475918578"
+	},
+	"iosAdMob": {
+		"videoId": "ca-app-pub-2794858347523060/5626430348",
+		"interstitialId": "ca-app-pub-2794858347523060/9572170940",
+		"bannerId": "ca-app-pub-2794858347523060/8104968616"
+	},
+	"cheatGrowRate": 0.5,
+	"showMass": false
+}

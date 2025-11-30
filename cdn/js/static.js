@@ -1,0 +1,15 @@
+var STATIC = {
+    BANNER_GAME_RESULT_728x90: "banner_battle",
+    BANNER_GAME_RESULT_300x600: "banner_battle_big",
+    BANNER_GAME_RESULT_970x250: "banner_battle_big2",
+    BANNER_VIDEO_728x90: "banner_video",
+    BANNER_START_COMMON: "landing_common",
+    BANNER_START_728x90: "landing_bottom",
+    BANNER_START_300x600L: "landing_left_big",
+    BANNER_START_300x600R: "landing_right_big",
+    BANNER_START_160x600L: "landing_left",
+    BANNER_START_160x600R: "landing_right",
+    BANNER_TYPE_STATIC: 0,
+    BANNER_TYPE_BATTLE: 1,
+    BANNER_TYPE_VIDEO: 2,
+};
